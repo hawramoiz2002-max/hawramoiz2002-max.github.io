@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unboxing Hawra Moiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&family=Outfit:wght@400;500;700&display=swap">
+<style>
+/* VOICE: a parcel arriving, loud and handmade, the joy of tearing tape and popping bubble wrap
+   IDEA: the portfolio is a shipping box: rip it open, shake it, pull parcels out, peel stickers, pop the packing
+   PICTURE: a 3D cardboard box covered in stickers that you can spin, shake and open; projects arc out onto the table
+   COLOUR and TYPE: kraft brown on grid paper, her purple tape, orange, teal and lime; Inter Tight 800-900 tight + Outfit
+   LAYOUT: box centre stage with parcels either side; then packing slip + sticker sheet on cardboard, bubble wrap, footer */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#16121b);--grid:light-dark(#dde6f1,#2a2433);--ink:light-dark(#1b1320,#f6efe6);--soft:light-dark(#5e5563,#b9aebf);--kr:#d9984f;--kr2:#c07f3a;--kr3:#8c5a27;--pu:#3b1d73;--or:#ff5b14;--li:#c8f53a;--te:#1f6f7a;--bk:#0f0d12}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+h1,h2,h3{font-family:"Inter Tight",sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.btn{min-height:48px;padding:10px 22px;border:3px solid var(--bk);border-radius:999px;background:var(--li);color:var(--bk);font-weight:700;box-shadow:4px 4px 0 var(--bk);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--bk)}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--bk)}
+.btn.w{background:#fff}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in-w{max-width:1240px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.tapes{position:relative;height:118px;overflow:hidden}
+.strip{position:absolute;left:-5%;width:110%;white-space:nowrap;overflow:hidden;padding:9px 0;font-family:"Inter Tight";font-weight:800;font-size:20px;letter-spacing:-.02em;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.strip div{display:inline-block;animation:run 30s linear infinite}.strip span{margin:0 18px}
+.s1{top:18px;background:var(--pu);color:var(--li);transform:rotate(-2deg)}
+.s2{top:62px;background:var(--or);color:#1b0d05;transform:rotate(1.5deg)}.s2 div{animation-direction:reverse}
+@keyframes run{to{transform:translateX(-50%)}}
+.top{position:absolute;z-index:3;top:8px;left:max(5vw,16px);right:max(5vw,16px);display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
+.top>*{pointer-events:auto}
+.logo{font-family:"Inter Tight";font-weight:900;font-size:22px;letter-spacing:-.05em;background:#fff;color:var(--bk);padding:2px 12px;border:3px solid var(--bk);border-radius:999px;transform:rotate(-4deg)}
+#snd{min-height:40px;padding:4px 14px;border:3px solid var(--bk);border-radius:999px;background:#fff;color:var(--bk);font-weight:700;font-size:15px;transform:rotate(3deg)}
+</style>
+<div class="tapes">
+  <div class="strip s1" aria-hidden="true"><div id="t1"></div></div>
+  <div class="strip s2" aria-hidden="true"><div id="t2"></div></div>
+  <div class="top"><span class="logo">Hawra.</span><button id="snd" aria-pressed="true">Sound: on</button></div>
+</div>
+
+<style>
+.stage{padding:10px max(4vw,14px) 70px}
+.wrap{max-width:1320px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr);grid-template-areas:"l c r";gap:28px;align-items:start}
+.cl{grid-area:l}.cr{grid-area:r}.cc{grid-area:c;text-align:center;position:sticky;top:10px}
+.cl,.cr{display:grid;gap:26px;padding-top:40px;position:relative}
+.deco{position:absolute;inset:0;pointer-events:none}.deco img{position:absolute;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25));transition:opacity .4s,transform .4s;animation:bob 4s ease-in-out infinite}.deco img.off{opacity:0;transform:scale(.6)}
+@keyframes bob{50%{translate:0 -10px}}
+@media(min-width:1001px){.slot .empty{display:none}}
+.arc{width:100%;max-width:640px;height:auto;display:block;margin:0 auto -18px}
+.arc text{font-family:"Inter Tight";font-weight:900;letter-spacing:-1.5px;fill:var(--pu)}
+:root[data-theme=dark] .arc text{fill:var(--li)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .arc text{fill:var(--li)}}
+.thlink{display:inline-block;margin-top:6px;font-weight:800;font-family:"Inter Tight";letter-spacing:-.02em;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none;transform:rotate(-1.5deg)}
+.lead{max-width:30em;margin:0 auto 6px;color:var(--soft);text-wrap:pretty}
+#hint{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
+.ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.tip{font-size:14px;color:var(--soft);margin-top:14px}
+@media(max-width:1000px){.deco{display:none}.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"c c" "l r"}.cc{position:static}.cl,.cr{padding-top:0}}
+@media(max-width:560px){.wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"c" "l" "r"}}
+@media(max-width:1000px){.slot:not(.out){min-height:64px}.slot:not(.out) .parcel{display:none}.slot .empty{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px}.slot .empty b{font-size:26px}}
+.scene{--w:clamp(210px,25vw,360px);--h:calc(var(--w)*.68);--d:calc(var(--w)*.78);perspective:1200px;height:calc(var(--w)*1.45);display:grid;place-items:center;touch-action:pan-y;cursor:grab;user-select:none;position:relative;margin-top:calc(var(--w)*.22)}
+.scene.dr{cursor:grabbing}
+.shadow{position:absolute;bottom:10%;left:50%;width:calc(var(--w)*1.5);height:40px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(40,20,0,.32),transparent);pointer-events:none}
+.shk{transform-style:preserve-3d}
+.closed .shk{animation:wig 3.2s ease-in-out infinite}
+@keyframes wig{0%,78%,100%{transform:none}82%{transform:rotate(-3deg) translateY(-6px)}86%{transform:rotate(3deg)}90%{transform:rotate(-2deg) translateY(-3px)}94%{transform:rotate(1deg)}}
+.hop{animation:hop .4s ease}@keyframes hop{40%{transform:translateY(-14px) scale(1.04,.96)}}
+.box{position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(var(--ry,-36deg))}
+.f{position:absolute;left:0;top:0;width:var(--w);height:var(--h);background:var(--kr);backface-visibility:hidden;overflow:hidden;background-image:linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:7px 100%}
+.fr{transform:translateZ(calc(var(--d)/2))}
+.bk{transform:rotateY(180deg) translateZ(calc(var(--d)/2));background-color:var(--kr2)}
+.rt,.lt{width:var(--d);left:calc((var(--w) - var(--d))/2);background-color:var(--kr2)}
+.rt{transform:rotateY(90deg) translateZ(calc(var(--w)/2))}
+.lt{transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
+.bt{height:var(--d);top:calc((var(--h) - var(--d))/2);transform:rotateX(-90deg) translateZ(calc(var(--h)/2));background-color:var(--kr3)}
+.in{background-color:var(--kr3);background-image:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.05))}
+.ifr{transform:translateZ(calc(var(--d)/2 - 1px)) rotateY(180deg)}
+.ibk{transform:translateZ(calc(var(--d)/-2 + 1px))}
+.irt{width:var(--d);left:calc((var(--w) - var(--d))/2);transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 1px)) rotateY(180deg)}
+.ilt{width:var(--d);left:calc((var(--w) - var(--d))/2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2 - 1px)) rotateY(180deg)}
+.ibt{height:var(--d);top:calc((var(--h) - var(--d))/2);transform:rotateX(90deg) translateZ(calc(var(--h)/-2 + 1px));background:#6b4219}
+.fl{position:absolute;left:0;top:0;width:var(--w);height:calc(var(--d)/2);transform-origin:top center;background:var(--kr);transition:transform .75s cubic-bezier(.45,1.5,.45,1);background-image:linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:7px 100%}
+.ff{transform:translateY(-1px) translateZ(calc(var(--d)/2)) rotateX(-90deg)}
+.fb{transform:translateY(-1px) translateZ(calc(var(--d)/-2)) rotateX(90deg);background-color:#cf8c45}
+.fsr,.fsl{width:var(--d);height:calc(var(--w)/2 - 3px);left:calc((var(--w) - var(--d))/2);background-color:var(--kr2);transition-delay:.18s}
+.fsr{transform:rotateY(90deg) translateZ(calc(var(--w)/2)) rotateX(-90deg)}
+.fsl{transform:rotateY(-90deg) translateZ(calc(var(--w)/2)) rotateX(-90deg)}
+.open .ff{transform:translateY(-1px) translateZ(calc(var(--d)/2)) rotateX(-212deg)}
+.open .fb{transform:translateY(-1px) translateZ(calc(var(--d)/-2)) rotateX(212deg)}
+.open .fsr{transform:rotateY(90deg) translateZ(calc(var(--w)/2)) rotateX(-205deg)}
+.open .fsl{transform:rotateY(-90deg) translateZ(calc(var(--w)/2)) rotateX(-205deg)}
+.tape{position:absolute;background:linear-gradient(180deg,rgba(255,230,170,.75),rgba(230,180,90,.75));box-shadow:inset 0 0 0 1px rgba(150,90,20,.25);transition:opacity .3s,transform .4s}
+.fl .tape{left:-2px;right:-2px;bottom:0;height:22%;display:grid;place-items:center;font-family:"Inter Tight";font-weight:900;font-size:calc(var(--w)*.05);color:var(--pu);letter-spacing:-.02em;white-space:nowrap}
+.side-tape{left:50%;top:0;width:18%;height:38%;transform:translateX(-50%);transform-origin:top}
+.ripped .tape{opacity:0}.ripped .side-tape{transform:translateX(-50%) scaleY(0)}
+.st{position:absolute;display:grid;place-items:center;text-align:center;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;box-shadow:0 2px 3px rgba(0,0,0,.25)}
+.st img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.slot{position:relative;min-height:240px}
+.empty{position:absolute;inset:0;border:3px dashed color-mix(in srgb,var(--ink) 30%,transparent);border-radius:18px;display:grid;place-items:center;align-content:center;gap:4px;color:var(--soft);font-weight:700;font-size:15px;text-align:center;padding:12px;transition:opacity .3s}
+.empty b{font-family:"Inter Tight";font-size:44px;letter-spacing:-.05em;opacity:.35}
+.slot.out .empty{opacity:0}
+.parcel{position:relative;display:block;width:100%;text-align:left;padding:0;border:3px solid var(--bk);border-radius:16px;background:#fff;color:#1b1320;overflow:hidden;box-shadow:6px 6px 0 var(--c);visibility:hidden;transition:box-shadow .2s;transform:rotate(var(--r,0deg))}
+.slot.out .parcel{visibility:visible}
+.parcel:hover{box-shadow:10px 10px 0 var(--c);animation:jig .5s ease}
+@keyframes jig{25%{transform:rotate(calc(var(--r) + 2deg)) translateY(-4px)}60%{transform:rotate(calc(var(--r) - 1.5deg)) translateY(-2px)}}
+.parcel .ph{aspect-ratio:16/10;background:var(--c);border-bottom:3px solid var(--bk);overflow:hidden;position:relative}
+.parcel .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.parcel:hover .ph img{transform:scale(1.05)}
+.parcel .om{position:absolute;right:10px;bottom:10px;background:var(--bk);color:#fff;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px;opacity:0;transform:translateY(6px);transition:.2s}
+.parcel:hover .om,.parcel:focus-visible .om{opacity:1;transform:none}
+.lab{padding:12px 14px 14px;background:#fffdf6;position:relative}
+.lab .to{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#6b6070;border-bottom:1.5px dashed #c9bfb0;padding-bottom:6px;margin-bottom:8px}
+.lab h3{font-size:24px;padding-right:64px}
+.lab .k{font-size:14px;color:#5e5563;margin-top:4px;font-weight:500;padding-right:66px}
+.bar{height:22px;margin-top:10px;width:62%;background:repeating-linear-gradient(90deg,#1b1320 0 2px,transparent 2px 4px,#1b1320 4px 5px,transparent 5px 8px,#1b1320 8px 11px,transparent 11px 13px)}
+.stamp{position:absolute;right:10px;top:30px;width:66px;height:66px;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Inter Tight";font-weight:900;font-size:12px;letter-spacing:-.02em;line-height:1;transform:rotate(-14deg);padding:6px;opacity:.9}
+</style>
+<main class="stage">
+  <div class="wrap">
+    <div class="cc">
+      <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="44"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio…</textPath></text></svg>
+      <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Unboxing Hawra Moiz's portfolio</h1>
+      <p class="lead">Communication design student, interaction design major. Six projects packed inside: apps, board games, card decks and a&nbsp;whole&nbsp;campaign.</p>
+      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a>
+      <div class="scene closed" id="scene" role="button" tabindex="0" aria-label="The portfolio box. Press Enter to open it and pull out projects. Arrow keys spin it.">
+        <div class="shadow"></div>
+        <div class="shk" id="shk"><div class="box" id="box">
+          <div class="f in ibt"></div><div class="f in ifr"></div><div class="f in ibk"></div><div class="f in irt"></div><div class="f in ilt"></div>
+          <div class="f bt"></div><div class="f bk"></div><div class="f lt" id="lt"></div><div class="f rt" id="rt"></div><div class="f fr" id="fr"></div>
+          <div class="fl fsr"></div><div class="fl fsl"></div>
+          <div class="fl ff"><div class="tape">handle with play</div></div><div class="fl fb"><div class="tape">handle with play</div></div>
+        </div></div>
+      </div>
+      <div id="hint" aria-live="polite">Click the box to rip the tape</div>
+      <div class="ctr"><button class="btn" id="all">Empty it all</button><button class="btn w" id="pack">Pack it back</button></div>
+      <p class="tip">Drag the box to spin it. Shake it hard and something might fall out.</p>
+    </div>
+    <div class="cl" id="cl"></div>
+    <div class="cr" id="cr"></div>
+  </div>
+</main>
+
+<style>
+.th{--pl:#3a1648;--pl2:#4e2063;--mg:#d0268f;--lv:#a98be6;--yl:#1d8a8a;background:var(--pl);color:#fff;border-block:3px solid var(--bk);position:relative;overflow:hidden;background-image:radial-gradient(circle at 85% 8%,rgba(208,38,143,.35),transparent 40%),radial-gradient(circle at 5% 60%,rgba(169,139,230,.18),transparent 35%)}
+.th .in-w{position:relative}
+.th .pri{display:inline-flex;background:var(--yl);color:#fff;font-weight:800;font-family:"Inter Tight";letter-spacing:-.02em;padding:6px 16px;border-radius:999px;border:3px solid var(--bk);transform:rotate(-2deg)}
+.th .top2{display:flex;align-items:center;gap:clamp(14px,3vw,30px);flex-wrap:wrap;margin:18px 0 0}
+.th .logo2{width:clamp(220px,28vw,360px);transform:rotate(-3deg);filter:drop-shadow(8px 8px 0 var(--mg))}
+.th h2.big{font-size:clamp(52px,9vw,120px);letter-spacing:-.06em;line-height:.9;margin:0;color:#fff;text-shadow:5px 5px 0 var(--mg)}
+.th .sub{font-weight:700;font-size:18px;margin:6px 0 0;color:#e6d6f5}
+.th p{color:#f0e6f7}
+.tv{background:#120818;border:3px solid var(--bk);border-radius:28px;padding:clamp(10px,1.4vw,16px);box-shadow:10px 10px 0 var(--mg);margin:clamp(24px,4vw,40px) 0}
+.tv .scr{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2a1032}
+.tv .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s}
+.tv .scr img.on{opacity:1}
+.tv .start{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);z-index:2;font-family:"Inter Tight";font-weight:900;letter-spacing:-.02em;font-size:clamp(16px,2vw,24px);background:var(--mg);color:#fff;border:3px solid var(--bk);border-radius:999px;padding:10px 26px;box-shadow:4px 4px 0 var(--bk);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{filter:brightness(1.25);transform:translateX(-50%) scale(1.04)}}
+.tv .cap{color:#e6d6f5;font-size:16px;font-weight:600;padding:12px 6px 10px;min-height:2.6em}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px}
+.thumbs button{flex:none;width:112px;aspect-ratio:16/9;padding:0;border:3px solid transparent;border-radius:10px;overflow:hidden;background:#2a1032;opacity:.6;transition:opacity .2s}
+.thumbs button img{width:100%;height:100%;object-fit:cover}
+.thumbs button[aria-pressed=true]{border-color:var(--lv);opacity:1}
+.thumbs button:hover{opacity:1}
+.th .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
+.th .lede{font-size:clamp(19px,2vw,22px);line-height:1.45;max-width:34em;margin:0 0 14px}
+.th .quote{background:#fff;color:#2a1032;border:3px solid var(--bk);border-radius:20px;box-shadow:8px 8px 0 var(--lv);padding:22px 24px;transform:rotate(1.5deg);font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:clamp(22px,2.6vw,30px);line-height:1.15}
+.th .quote small{display:block;font-family:Outfit;font-weight:500;letter-spacing:0;font-size:14px;color:#6b4a7a;margin-top:10px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 0}
+.nums div{background:var(--pl2);border:3px solid var(--bk);border-radius:18px;padding:12px 14px;box-shadow:4px 4px 0 var(--bk)}
+.nums b{display:block;font-family:"Inter Tight";font-weight:900;letter-spacing:-.05em;font-size:clamp(36px,4.5vw,54px);line-height:1;color:var(--lv)}
+.th h3.sec{font-size:clamp(30px,4vw,46px);margin:clamp(44px,6vw,72px) 0 18px}
+.chal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.chal figure{margin:0;background:#fff;color:#2a1032;border:3px solid var(--bk);border-radius:22px;overflow:hidden;box-shadow:6px 6px 0 var(--bk);cursor:pointer;transition:transform .2s}
+.chal figure:hover{transform:translateY(-5px) rotate(-.8deg)}
+.chal img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:3px solid var(--bk);background:#2a1032}
+.chal figcaption{padding:14px 16px 16px;font-size:15px;line-height:1.45}
+.chal b{display:block;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;font-size:24px;margin-bottom:4px}
+.booth{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center;margin-top:clamp(44px,6vw,72px);background:var(--yl);color:#fff;border:3px solid var(--bk);border-radius:26px;padding:clamp(16px,2.6vw,26px);box-shadow:8px 8px 0 var(--mg)}
+.booth img{width:100%;border-radius:14px;border:3px solid var(--bk);display:block}
+.booth h3{font-size:clamp(28px,3.4vw,40px)}.th .booth p{color:#e3f4f3;margin:8px 0 0}
+@media(max-width:900px){.th .grid,.booth{grid-template-columns:1fr}.chal{grid-template-columns:1fr}}
+@media(max-width:520px){.nums{gap:8px}.nums div{padding:10px}}
+</style>
+<section class="band th" id="thesis" aria-labelledby="thT">
+  <div class="in-w">
+    <span class="pri">Priority parcel · the main item</span>
+    <div class="top2"><img class="logo2" src="img/ll/logo_final.png" alt=""><div><h2 id="thT" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ladees Loug</h2><p class="sub" style="font-size:clamp(18px,2vw,22px);max-width:16em">My thesis, and a game. Communication Design, interaction design major.</p></div></div>
+
+    <div class="tv">
+      <div class="scr" id="scr"></div>
+      <div class="cap" id="scrCap" aria-live="polite"></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+
+    <div class="grid">
+      <div>
+        <p class="lede">A lifetime of small, normalised limits on where women in Karachi can go adds up to a gap in navigation skills, confidence and independence.</p>
+        <p class="lede" style="font-size:18px">Ladees Loug turns that research into a 2D narrative game built in Godot. You play Safa on a pharmacy run, and every choice moves her Confidence, Energy and Time.</p>
+        <div class="nums"><div><b>20</b>interviews</div><div><b>28</b>survey responses</div><div><b>2</b>focus groups</div></div>
+      </div>
+      <div class="quote">"I thought I wasn't caged, until I realised my cage may be just bigger than others."<small>Where it started for me</small></div>
+    </div>
+
+    <div class="booth"><img src="img/ll/f_booth.jpg" alt="Ladees Loug exhibition booth panels" loading="lazy"><div><h3>The exhibition booth</h3><p>Set up as a playable booth at the IVS Thesis Show in December 2026, with panels that ask visitors: is safety the only thing standing between women and their freedom to occupy public spaces?</p></div></div>
+  </div>
+</section>
+
+
+<style>
+.card-band{background:var(--kr);color:#2a1607;background-image:linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px),radial-gradient(circle at 20% 10%,rgba(255,255,255,.18),transparent 40%);background-size:9px 100%,100% 100%;border-block:3px solid var(--bk)}
+.card-band .in-w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+@media(max-width:860px){.card-band .in-w{grid-template-columns:1fr}}
+.slip{background:#fffef9;color:#1b1320;max-width:440px;width:100%;margin:auto;padding:26px 26px 34px;box-shadow:0 18px 30px rgba(60,30,0,.3);transform:rotate(-2deg);position:relative;font-size:15px;clip-path:polygon(0 0,100% 0,100% calc(100% - 10px),95% 100%,90% calc(100% - 10px),85% 100%,80% calc(100% - 10px),75% 100%,70% calc(100% - 10px),65% 100%,60% calc(100% - 10px),55% 100%,50% calc(100% - 10px),45% 100%,40% calc(100% - 10px),35% 100%,30% calc(100% - 10px),25% 100%,20% calc(100% - 10px),15% 100%,10% calc(100% - 10px),5% 100%,0 calc(100% - 10px))}
+.slip .print{overflow:hidden;max-height:0;transition:max-height 2.2s steps(22)}
+.slip.on .print{max-height:900px}
+.slip h2{font-size:34px}
+.slip .meta{display:flex;justify-content:space-between;color:#6b6070;font-size:13px;margin:6px 0 14px;border-bottom:2px dashed #cfc6b8;padding-bottom:10px}
+.slip table{width:100%;border-collapse:collapse}
+.slip td{padding:6px 0;border-bottom:1px dotted #cfc6b8;vertical-align:top}
+.slip td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
+.slip .tot{display:flex;justify-content:space-between;font-family:"Inter Tight";font-weight:900;font-size:22px;letter-spacing:-.03em;margin-top:12px}
+.slip .note{margin-top:14px;color:#5e5563;font-size:14px}
+.slip .bar{width:70%;height:34px;margin:16px auto 0}
+.sheetbox h2{margin-bottom:8px}.sheetbox>p{margin:0 0 18px;max-width:30em}
+.sheet{position:relative;background:#fff;border-radius:22px;border:3px solid var(--bk);box-shadow:8px 8px 0 var(--bk);padding:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background-image:repeating-linear-gradient(-45deg,transparent 0 14px,rgba(0,0,0,.025) 14px 15px)}
+.peel{aspect-ratio:1;overflow:hidden;display:grid;place-items:center;border:2px dashed #d7cfc4;border-radius:16px;position:relative;touch-action:none}
+.peel img.sk{height:86%;object-fit:contain}
+.peel .sk{width:86%;cursor:grab;user-select:none;-webkit-user-drag:none;transition:transform .2s;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
+.peel .sk:hover{transform:rotate(-6deg) scale(1.06)}
+.peel.gone .sk{visibility:hidden}
+.peel .tx{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;font-size:clamp(13px,1.5vw,18px);border:5px solid #fff;padding:6px}
+.stuck{position:absolute;z-index:40;width:110px;cursor:grab;touch-action:none;user-select:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.3))}
+.stuck.tx2{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;font-size:18px;border:5px solid #fff;padding:6px}
+.sheetbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.sheetbar span{font-weight:700}
+@media(max-width:520px){.sheet{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section class="band card-band" id="about">
+  <div class="in-w">
+    <div class="slip" id="slip">
+      <h2>Packing slip</h2>
+      <div class="meta"><span>Order: portfolio 2026</span><span>Packed by Hawra Moiz</span></div>
+      <div class="print">
+        <table>
+          <tr><td>Communication design student, interaction design major</td><td>×1</td></tr>
+          <tr><td>Apps designed (SocialSync, Tickit, Learning Ka Wheel app + site)</td><td>×3</td></tr>
+          <tr><td>Board and card games (The Lost Toy Society, Save the Sur)</td><td>×2</td></tr>
+          <tr><td>Design system built from scratch</td><td>×1</td></tr>
+          <tr><td>Film art directed (a brand new role)</td><td>×1</td></tr>
+          <tr><td>Store flow redesigned through interviews, site visits and card sorting</td><td>×1</td></tr>
+          <tr><td>Card decks, packaging, logos and illustrations</td><td>lots</td></tr>
+          <tr><td>Playtests</td><td>too many to count</td></tr>
+        </table>
+        <div class="tot"><span>Total</span><span>6 projects</span></div>
+        <p class="note">Shipped from the Department of Communication Design, Indus Valley School of Art and Architecture. Contents may make you want to play a board game.</p>
+        <div class="bar"></div>
+      </div>
+    </div>
+    <div class="sheetbox">
+      <h2>Peel a sticker</h2>
+      <p>Characters, legends and logos from my projects, from The Lost Toy Society to Ladees Loug. Drag one off the sheet and stick it anywhere on the page, even on the box.</p>
+      <div class="sheet" id="sheet"></div>
+      <div class="sheetbar"><button class="btn w" id="restick">New sheet</button><span id="stkcount" aria-live="polite"></span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.wrapband{background:var(--te);color:#fff}
+.wrapband .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.wrapband p{margin:8px 0 0;color:#cfecef;max-width:30em}
+.bw{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:8px;padding:18px;border-radius:18px;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);touch-action:none;user-select:none;-webkit-user-select:none}
+.bub{aspect-ratio:1;border-radius:50%;border:0;padding:0;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95) 0 10%,rgba(255,255,255,.35) 22%,rgba(255,255,255,.12) 60%,rgba(255,255,255,.28) 100%);box-shadow:inset -3px -5px 8px rgba(0,0,0,.12),0 2px 0 rgba(0,0,0,.08);transition:transform .12s}
+.bub:hover{transform:scale(1.06)}
+.bub.p{background:radial-gradient(circle,rgba(255,255,255,.06),rgba(255,255,255,.14));box-shadow:inset 0 0 0 2px rgba(255,255,255,.18);transform:scale(.86);animation:squish .25s}
+@keyframes squish{0%{transform:scale(1.15)}100%{transform:scale(.86)}}
+.bwstat{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bwstat span{background:#0d3a40;border-radius:999px;padding:8px 16px;font-weight:700}
+#bwmsg{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;min-height:1.3em;margin-top:16px;color:var(--li)}
+</style>
+<section class="band wrapband">
+  <div class="in-w">
+    <div class="hd"><div><h2>Leftover bubble wrap</h2><p>Every good parcel comes with some. Pop them one by one, or hold and drag to pop a whole row.</p></div>
+      <div class="bwstat"><span id="bwn">0 popped</span><button class="btn" id="bwr">Fresh sheet</button></div></div>
+    <div class="bw" id="bw"></div>
+    <div id="bwmsg" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--bk);color:#fff;text-align:center;padding:clamp(48px,7vw,90px) 16px}
+.foot .big{font-family:"Inter Tight";font-weight:900;letter-spacing:-.06em;font-size:clamp(70px,15vw,210px);line-height:.95;color:var(--li);cursor:pointer;user-select:none;display:inline-block;transition:transform .2s}
+.foot .big:hover{transform:rotate(-2deg) scale(1.03)}
+.foot p{max-width:32em;margin:18px auto;color:#cfc6d6;font-size:19px}
+.foot .mail{display:inline-block;font-size:clamp(20px,3vw,30px);font-weight:700;color:#fff;border-bottom:4px solid var(--or);text-decoration:none}
+.foot small{display:block;color:#8d8496;font-size:13px;margin-top:6px}
+</style>
+<footer class="foot" id="hi">
+  <div class="big" id="thx" title="Click me">Thankyou.</div>
+  <p>That's the whole box. If you've got a project, a studio spot or a game night, I'd love to hear from you.</p>
+  <a class="mail" href="mailto:hello@hawramoiz.com">hello@hawramoiz.com</a>
+  <small>Placeholder address, swap in your real one</small>
+  <div style="margin-top:22px"><button class="btn" id="copy">Copy email</button></div>
+  <small style="margin-top:28px">© 2026 Hawra Moiz · Communication Design, Indus Valley School of Art and Architecture</small>
+</footer>
+
+<style>
+dialog{width:min(1000px,94vw);max-height:92vh;border:3px solid var(--bk);border-radius:24px;padding:0;background:var(--bg);color:var(--ink);box-shadow:12px 12px 0 var(--c,#ff5b14)}
+dialog::backdrop{background:rgba(15,13,18,.7);backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .35s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{from{transform:scale(.85) rotate(-2deg);opacity:0}}
+.mh{background:var(--c);color:var(--on);padding:26px 28px 22px;position:relative}
+.mh h3{font-size:clamp(32px,5vw,48px);padding-right:50px}.mh .k{font-weight:700;margin-top:6px;opacity:.85}
+.x{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:3px solid var(--bk);background:#fff;color:var(--bk);font-size:22px;font-weight:700}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 28px 6px}
+.gal img{flex:none;height:min(52vh,420px);max-width:88%;object-fit:contain;border-radius:12px;scroll-snap-align:center;background:light-dark(#f2ece4,#221b28)}
+.gn{display:flex;gap:8px;padding:6px 28px;align-items:center}.gn button{width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);background:transparent;font-weight:700}
+.gn span{font-size:14px;color:var(--soft);margin-left:6px}
+.mb{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding:10px 28px 30px}
+.mb h4{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;margin:12px 0 6px}
+.mb p{margin:0 0 12px}.mb ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.mb li{border:2.5px solid var(--ink);border-radius:999px;padding:4px 12px;font-size:15px;font-weight:500}
+.nx{display:flex;justify-content:space-between;gap:10px;padding:0 28px 26px;flex-wrap:wrap}
+@media(max-width:700px){.mb{grid-template-columns:1fr}}
+canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:100;width:100%;height:100%}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div id="dc"></div></dialog>
+<canvas id="conf"></canvas>
+
+<script>
+{
+const P=[
+ {t:"Learning Ka Wheel",k:"Capstone project",tag:"Campaign + app",c:"#ff5b14",on:"#1b0d05",cov:"lkw-cover",img:["lkw-cover","g-lkw-vol","lkw-photo","lkw-brand","lkw-app","g-lkw-site","g-lkw-film","lkw-shirt"],
+  say:"Careful, there's a whole campaign in there",
+  a:["Learning Ka Wheel is a youth-led life skills platform that lets trained volunteers deliver practical, character-driven learning in under-resourced government schools, bridging the gap between education and real-life readiness at scale.","The campaign started with a full redesign of the brand identity. Using the new identity, I built the app and the website, and stepped into a role that was brand new to me: art director of the film."],
+  r:["UI/UX designer: app","UI/UX designer: website","Art director: film","Brand identity","Volunteer guidebook","Social media"]},
+ {t:"The Lost Toy Society",k:"Studio Major IxD: Interaction in Game Design",tag:"Board game",c:"#3b1d73",on:"#fff",cov:"lts-cover",img:["lts-cover","g-lts-art","g-lts-board","g-lts-cards","lts-cards"],
+  say:"Quick, before the Shadow Monster notices",
+  a:["The Lost Toy Society is a cooperative survival and exploration game for 4 players, accidentally shrunk by their scientist grandparents' Shrinking Machine and stuck in the forgotten world under the bed.","Players manage their Brain, Guts and Dash stats, recover the toy pieces the Shadow has scattered, and race to the machine before its battery dies. Most importantly: don't get caught in the dark.","The whole team ideated together and we ran multiple rounds of playtesting."],
+  r:["Board design","Card design","Stats meter","The Torch","Attach and detach battery pocket"]},
+ {t:"SocialSync",k:"Studio Major IxD: Designing Interactions (UI)",tag:"App + design system",c:"#8a5cf5",on:"#fff",cov:"ss-cover",img:["ss-cover","ss-hero","ss-screens","ss-system"],
+  say:"Synced and ready, it found a free slot",
+  a:["In the interaction design studio we started from the basics and built entire design systems ourselves: colour palette, typography, grids, components, icons and imagery.","SocialSync is a personal project made with that system. It helps friends with hectic schedules stay in touch by syncing calendars, sharing their free dates and times, and suggesting activities and places to meet."],
+  r:["Design system","Colour and type","Components and icons","UI design","Happy flow"]},
+ {t:"Seoul Station",k:"Studio Major IxD: Designing Experience (UX)",tag:"UX research",c:"#e8392f",on:"#fff",cov:"seoul-cover",img:["seoul-cover","seoul-iso","seoul-story"],
+  say:"One ramen, coming right up",
+  a:["Seoul Station is Karachi's first Korean convenience store, where people pick from a wall of ramen and get the 7/11 experience.","After going through it ourselves and researching how it's done elsewhere, including what bothers customers and slows them down, we designed a new layout. We made a few iterations, tested them, and picked the best one."],
+  r:["User interviews","Site visits","Card sorting","Competitor analysis at The Nood","Full storyboard of the revised flow"]},
+ {t:"Save the Sur",k:"Studio Minor: Graphic Design",tag:"Card game",c:"#1f6f7a",on:"#fff",cov:"sur-cover",img:["sur-cover","sur-box","g-sur-art","sur-pack","sur-cards","g-sur-deck"],
+  say:"Sa, Re, Ga, Ma… it's out!",
+  a:["Music is under threat: Eastern classical Raags are fading beneath modern sound. You play as musicians protecting the eight essential notes (Sa, Re, Ga, Ma, Pa, Dha, Ni, Sa), the core of every classical composition.","Modern Raag Erasers stand in your way. As the mehfil unfolds, you meet the spirits of classical legends whose blessings boost your abilities on the way to becoming the next great maestro.","There are two decks: the main deck, and a spirit deck unlocked when a spirit card is played. Both went through lots of iterations and playtests."],
+  r:["Logo","Card design: main and spirit decks","Packaging","Illustrations"]},
+ {t:"Tickit",k:"Studio Major IxD: Managing Tech Products",tag:"App",c:"#c8f53a",on:"#0f0d12",cov:"tickit-cover",img:["tickit-cover","tickit-hero","tickit-screens"],
+  say:"Ticket for one, with loyalty points",
+  a:["Tickit makes event-going more rewarding with seamless ticket buying and loyalty rewards and incentives tailored to each user.","Market research showed that most event ticket platforms in Pakistan only sell tickets, with no rewards or loyalty points to bring people back. The app was built on Vercel v0, going back and forth as a team on the designs and colours."],
+  r:["Logo","User segmentation","Personas","Competitor analysis","How might we statements"]}
+];
+const src=n=>`img/${n}.jpg`,$=s=>document.querySelector(s),RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+/* sound: tiny synth, no files */
+let AC=null,muted=false;
+const ac=()=>{if(muted)return null;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state=="suspended")AC.resume();return AC}catch{return null}};
+function tone(f1,f2,d,type="sine",g=.25){const c=ac();if(!c)return;const o=c.createOscillator(),v=c.createGain(),t=c.currentTime;o.type=type;o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(v).connect(c.destination);o.start(t);o.stop(t+d)}
+function noise(d,f1,f2,q=1,g=.3){const c=ac();if(!c)return;const n=c.sampleRate*d,b=c.createBuffer(1,n,c.sampleRate),x=b.getChannelData(0);for(let i=0;i<n;i++)x[i]=(Math.random()*2-1)*(Math.random()<.3?1:.4);const s=c.createBufferSource(),fl=c.createBiquadFilter(),v=c.createGain(),t=c.currentTime;s.buffer=b;fl.type="bandpass";fl.Q.value=q;fl.frequency.setValueAtTime(f1,t);fl.frequency.exponentialRampToValueAtTime(f2,t+d);v.gain.setValueAtTime(g,t);v.gain.exponentialRampToValueAtTime(.001,t+d);s.connect(fl).connect(v).connect(c.destination);s.start(t)}
+const sfx={rip:()=>noise(.45,600,3800,1.4,.6),pop:()=>{tone(700,90,.07,"sine",.35);noise(.04,2500,1200,2,.25)},whoosh:()=>noise(.35,300,1800,.8,.35),land:()=>tone(170,55,.14,"triangle",.4),rattle:()=>{for(let i=0;i<4;i++)setTimeout(()=>noise(.05,900,700,3,.25),i*60)},ding:()=>{tone(880,880,.25,"sine",.18);setTimeout(()=>tone(1320,1320,.35,"sine",.15),120)},stick:()=>noise(.08,400,200,1,.3),thud:()=>tone(120,50,.2,"triangle",.5)};
+$("#snd").onclick=e=>{muted=!muted;e.target.textContent="Sound: "+(muted?"off":"on");e.target.setAttribute("aria-pressed",String(!muted))};
+
+const w1=["Thesis: Ladees Loug","Handle with play","Fragile: full of ideas","Shipped from Karachi","Interaction design inside","This side up (mostly)"],w2=["UI/UX","Board games","Art direction","Card design","Branding","User research","Design systems","Packaging"];
+$("#t1").innerHTML=[...w1,...w1,...w1].map(w=>`<span>${w}</span><span>✶</span>`).join("");
+$("#t2").innerHTML=[...w2,...w2,...w2].map(w=>`<span>${w}</span><span>●</span>`).join("");
+
+const st=(css,html)=>`<div class="st" style="${css}">${html}</div>`;
+$("#fr").innerHTML=
+  st("left:7%;top:12%;width:46%;height:30%;background:var(--pu);color:var(--li);border-radius:6px;font-size:calc(var(--w)*.07);transform:rotate(-4deg);padding:4px","Hawra Moiz<br>portfolio 2026")+
+  st("right:6%;top:8%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--li);color:var(--bk);font-size:calc(var(--w)*.055);transform:rotate(10deg)","IxD<br>inside")+
+  st("left:10%;bottom:10%;width:40%;height:26%;border:3px solid #d0231c;color:#d0231c;background:transparent;box-shadow:none;font-size:calc(var(--w)*.06);transform:rotate(6deg)","Fragile:<br>full of ideas")+
+  `<img src="img/stk/kid0.png" alt="" style="position:absolute;right:8%;bottom:4%;width:24%;transform:rotate(-8deg)">`+
+  `<div class="tape side-tape" style="top:-2px;width:18%;height:22%"></div>`;
+$("#rt").innerHTML=`<div class="tape side-tape"></div>`+
+  st("left:10%;top:44%;width:38%;aspect-ratio:1;border-radius:50%;background:var(--or);color:#1b0d05;font-size:calc(var(--w)*.05);transform:rotate(-12deg)","Shipped<br>from<br>Karachi")+
+  `<img src="img/stk/sur2.png" alt="" style="position:absolute;right:8%;top:38%;width:38%;transform:rotate(8deg)">`;
+$("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up<br>(mostly)")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
+
+const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
+$("#cl").innerHTML=`<div class="deco"><img data-s="0" src="img/stk/tl_safa.png" alt="" style="width:66%;left:8%;top:20px;rotate:-6deg"><img data-s="1" src="img/stk/tl_car.png" alt="" style="width:74%;left:10%;top:350px;rotate:6deg;animation-delay:-1.3s"><img data-s="2" src="img/stk/kid1.png" alt="" style="width:40%;left:30%;top:560px;rotate:-5deg;animation-delay:-2.6s"></div>`+[0,1,2].map(i=>parcel(P[i],i)).join("");
+$("#cr").innerHTML=`<div class="deco"><img data-s="3" src="img/stk/sur1.png" alt="" style="width:52%;left:30%;top:40px;rotate:9deg;animation-delay:-.8s"><img data-s="4" src="img/stk/tl_aunty.png" alt="" style="width:62%;left:12%;top:300px;rotate:-6deg;animation-delay:-2s"><img data-s="5" src="img/stk/tl_gola.png" alt="" style="width:66%;left:22%;top:560px;rotate:4deg;animation-delay:-3s"></div>`+[3,4,5].map(i=>parcel(P[i],i)).join("");
+document.querySelectorAll(".parcel").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.i)});
+
+const scene=$("#scene"),box=$("#box"),shk=$("#shk"),order=[0,3,1,4,2,5];
+let opened=false,out=new Set(),busy=false;
+const hint=t=>$("#hint").textContent=t;
+const boxPt=()=>{const b=box.getBoundingClientRect();return{x:b.left+b.width/2,y:b.top+b.height*.2}};
+function hop(){shk.classList.remove("hop");void shk.offsetWidth;shk.classList.add("hop")}
+function openBox(){opened=true;scene.classList.remove("closed");box.classList.add("ripped");sfx.rip();setTimeout(()=>{box.classList.add("open");const p=boxPt();burst({x:p.x,y:p.y,peanut:true,n:70})},RM?0:250);hint("Ooh. Click again to pull something out")}
+function fly(i){
+  const slot=$("#s"+i),card=slot.querySelector(".parcel");slot.classList.add("out");out.add(i);document.querySelector(`.deco img[data-s="${i}"]`)?.classList.add("off");sfx.whoosh();setTimeout(sfx.land,RM?0:850);
+  if(RM)return;
+  const b=boxPt(),c=card.getBoundingClientRect();
+  const dx=b.x-(c.left+c.width/2),dy=b.y-(c.top+c.height/2),r=getComputedStyle(card).getPropertyValue("--r");
+  card.animate([{transform:`translate(${dx}px,${dy+40}px) scale(.12) rotate(-25deg)`,opacity:0},{transform:`translate(${dx*.55}px,${dy-160}px) scale(.75) rotate(14deg)`,opacity:1,offset:.45},{transform:`rotate(${r})`}],{duration:950,easing:"cubic-bezier(.25,.8,.25,1)"});
+}
+function done(){hint("That's everything! Now scroll down for the main item: my thesis");setTimeout(()=>{sfx.ding();burst({})},600)}
+function pull(extra){
+  if(busy)return;
+  if(!opened){openBox();return}
+  const i=order.find(k=>!out.has(k));
+  if(i===undefined){hint("Box is empty! Pack it back to play again");hop();sfx.thud();return}
+  hop();fly(i);
+  if(out.size==6)done();else hint(`${extra||""}${P[i].say} (${out.size} of 6)`);
+}
+$("#all").onclick=()=>{if(busy)return;if(!opened)openBox();busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}left.forEach((k,n)=>setTimeout(()=>{hop();fly(k);if(n==left.length-1){busy=false;done()}},(RM?0:450)+n*230))};
+$("#pack").onclick=()=>{
+  if(busy||!opened)return;busy=true;const b=boxPt();const list=[...out];sfx.whoosh();
+  list.forEach((i,n)=>setTimeout(()=>{const slot=$("#s"+i),card=slot.querySelector(".parcel"),c=card.getBoundingClientRect();
+    const end=()=>{slot.classList.remove("out");document.querySelector(`.deco img[data-s="${i}"]`)?.classList.remove("off")};
+    if(RM)return end();
+    card.animate([{transform:getComputedStyle(card).transform},{transform:`translate(${b.x-(c.left+c.width/2)}px,${b.y-(c.top+c.height/2)}px) scale(.1) rotate(30deg)`,opacity:0}],{duration:500,easing:"ease-in"}).onfinish=end},n*120));
+  setTimeout(()=>{out.clear();box.classList.remove("open");setTimeout(()=>{box.classList.remove("ripped");scene.classList.add("closed");opened=false;busy=false;sfx.thud();hint("All packed and taped up. Click to open again")},RM?0:700)},(RM?0:list.length*120+500));
+};
+
+/* spin + shake */
+let ry=-36,sx=0,base=0,moved=0,down=false,lastDir=0,flips=[],lastX=0;
+scene.addEventListener("pointerdown",e=>{down=true;moved=0;sx=lastX=e.clientX;base=ry;flips=[];lastDir=0;scene.setPointerCapture(e.pointerId)});
+scene.addEventListener("pointermove",e=>{if(!down)return;const d=e.clientX-sx,v=e.clientX-lastX;lastX=e.clientX;moved=Math.max(moved,Math.abs(d));
+  if(moved>6){scene.classList.add("dr");ry=base+d*.5;box.style.setProperty("--ry",ry+"deg")}
+  if(Math.abs(v)>7){const dir=Math.sign(v);if(lastDir&&dir!==lastDir){const now=performance.now();flips=flips.filter(t=>now-t<700);flips.push(now);
+    if(flips.length>=4){flips=[];hop();if(!opened){sfx.rattle();hint("Something's rattling in there… click to open it")}else pull("You shook one loose! ")}}lastDir=dir}});
+scene.addEventListener("pointerup",()=>{down=false;scene.classList.remove("dr");if(moved<=6)pull()});
+scene.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();pull()}if(e.key=="ArrowLeft"||e.key=="ArrowRight"){ry+=e.key=="ArrowLeft"?-15:15;box.style.setProperty("--ry",ry+"deg")}});
+
+/* case modal */
+const dlg=$("#dlg");
+function openP(i){
+  const p=P[i];dlg.style.setProperty("--c",p.c);dlg.style.setProperty("--on",p.on);
+  $("#dc").innerHTML=`<div class="mh"><button class="x" id="xb" aria-label="Close">✕</button><h3 id="dt">${p.t}</h3><div class="k">${p.k}</div></div>
+  <div class="gal" id="gal">${p.img.map(n=>`<img src="${src(n)}" alt="${p.t} visual" loading="lazy">`).join("")}</div>
+  <div class="gn"><button data-d="-1" aria-label="Previous image">←</button><button data-d="1" aria-label="Next image">→</button><span>${p.img.length} images</span></div>
+  <div class="mb"><div><h4>The project</h4>${p.a.map(t=>`<p>${t}</p>`).join("")}</div><div><h4>What I did</h4><ul>${p.r.map(t=>`<li>${t}</li>`).join("")}</ul></div></div>
+  <div class="nx"><button class="btn w" data-j="${(i+5)%6}">← ${P[(i+5)%6].t}</button><button class="btn" data-j="${(i+1)%6}">${P[(i+1)%6].t} →</button></div>`;
+  $("#xb").onclick=()=>dlg.close();const g=$("#gal");
+  dlg.querySelectorAll(".gn button").forEach(b=>b.onclick=()=>g.scrollBy({left:+b.dataset.d*g.clientWidth*.8,behavior:"smooth"}));
+  dlg.querySelectorAll(".nx button").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.j)});
+  if(!dlg.open)dlg.showModal();g.scrollLeft=0;dlg.scrollTop=0;
+}
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{const g=$("#gal");if(!g)return;if(e.key=="ArrowRight")g.scrollBy({left:g.clientWidth*.8,behavior:"smooth"});if(e.key=="ArrowLeft")g.scrollBy({left:-g.clientWidth*.8,behavior:"smooth"})});
+
+/* packing slip prints when it scrolls into view */
+const slip=$("#slip"),io=new IntersectionObserver(es=>{if(es[0].isIntersecting){slip.classList.add("on");io.disconnect()}},{threshold:.3});io.observe(slip);
+
+/* sticker sheet */
+const STK=[{img:"tl_logo"},{img:"kid0"},{img:"tl_ufff"},{img:"sur1"},
+ {img:"lkw"},{img:"tl_aunty"},{img:"kid1"},{img:"tl_fikar"},
+ {img:"tl_safa"},{img:"card"},{img:"tl_ankhein"},{img:"sur2"},
+ {img:"kid2"},{img:"tl_car"},{tx:"IxD<br>major",bg:"#ff5b14",fg:"#1b0d05"},{img:"kid3"}];
+const sheet=$("#sheet");let stuck=0;
+function renderSheet(){
+  document.querySelectorAll(".stuck").forEach(s=>s.remove());stuck=0;cnt();
+  sheet.innerHTML=STK.map((s,i)=>`<div class="peel" data-i="${i}">${s.img?`<img class="sk" src="img/stk/${s.img}.png" alt="Sticker" draggable="false">`:`<div class="sk tx" style="background:${s.bg};color:${s.fg}">${s.tx}</div>`}</div>`).join("");
+  sheet.querySelectorAll(".peel").forEach(p=>p.addEventListener("pointerdown",e=>{if(p.classList.contains("gone"))return;e.preventDefault();peel(p,e)}));
+}
+function cnt(){$("#stkcount").textContent=stuck?`${stuck} sticker${stuck>1?"s":""} stuck on the page`:""}
+function makeDrag(el,e,offX,offY){
+  el.style.zIndex=60;el.setPointerCapture(e.pointerId);
+  const mv=ev=>{el.style.left=(ev.pageX-offX)+"px";el.style.top=(ev.pageY-offY)+"px"};
+  const up=()=>{el.style.zIndex=40;el.style.transform=`rotate(${Math.random()*24-12}deg)`;sfx.stick();el.removeEventListener("pointermove",mv);el.removeEventListener("pointerup",up)};
+  el.addEventListener("pointermove",mv);el.addEventListener("pointerup",up);
+}
+function peel(p,e){
+  const s=STK[p.dataset.i],src2=p.querySelector(".sk"),r=src2.getBoundingClientRect();
+  const el=s.img?Object.assign(document.createElement("img"),{src:`img/stk/${s.img}.png`,alt:"",draggable:false}):Object.assign(document.createElement("div"),{innerHTML:s.tx});
+  el.className="stuck"+(s.img?"":" tx tx2");if(!s.img)Object.assign(el.style,{background:s.bg,color:s.fg});
+  el.style.width=Math.max(90,r.width*1.1)+"px";
+  const offX=e.clientX-r.left,offY=e.clientY-r.top;
+  el.style.left=(e.pageX-offX)+"px";el.style.top=(e.pageY-offY)+"px";el.style.transform="rotate(-6deg) scale(1.08)";
+  document.body.appendChild(el);p.classList.add("gone");stuck++;cnt();noise(.18,2000,600,1,.25);
+  el.addEventListener("pointerdown",ev=>{ev.preventDefault();const rr=el.getBoundingClientRect();el.style.transform="scale(1.08)";makeDrag(el,ev,ev.clientX-rr.left,ev.clientY-rr.top)});
+  makeDrag(el,e,offX,offY);
+}
+$("#restick").onclick=renderSheet;renderSheet();
+
+/* bubble wrap */
+const bw=$("#bw");let popped=0,bwDown=false,total=0;
+const msgs={10:"Very satisfying.",30:"Okay, you're hooked.",60:"Should you be looking at the projects?",100:"Certified bubble wrap professional."};
+function fillBW(){const n=window.innerWidth<600?42:84;total=n;popped=0;$("#bwn").textContent="0 popped";$("#bwmsg").textContent="";bw.innerHTML=Array.from({length:n},()=>`<button class="bub" aria-label="Bubble"></button>`).join("")}
+function popB(b){if(!b||!b.classList.contains("bub")||b.classList.contains("p"))return;b.classList.add("p");b.setAttribute("aria-label","Popped bubble");popped++;sfx.pop();$("#bwn").textContent=popped+" popped";if(msgs[popped])$("#bwmsg").textContent=msgs[popped];if(popped==total){$("#bwmsg").textContent="Every single one. Respect.";burst({})}}
+bw.addEventListener("pointerdown",e=>{bwDown=true;popB(e.target.closest(".bub"));try{bw.releasePointerCapture(e.pointerId)}catch{}});
+bw.addEventListener("pointermove",e=>{if(!bwDown)return;popB(document.elementFromPoint(e.clientX,e.clientY)?.closest?.(".bub"))});
+addEventListener("pointerup",()=>bwDown=false);
+bw.addEventListener("keydown",e=>{if((e.key=="Enter"||e.key==" ")&&e.target.classList.contains("bub")){e.preventDefault();popB(e.target)}});
+bw.addEventListener("click",e=>{if(e.detail===0)popB(e.target.closest(".bub"))});
+$("#bwr").onclick=fillBW;fillBW();
+
+
+/* ===== Ladees Loug ===== */
+const LL="img/ll/";
+let honkA=null;const honk=()=>{if(muted)return;try{honkA=honkA||new Audio(LL+"honk.mp3");honkA.currentTime=0;honkA.play().catch(()=>{})}catch{}};
+const TVS=[["cover","Title screen"],["intro_a","Intro: Safa heads out, Ammi is not convinced"],["intro_b","Intro: Ammi has a few things to say"],["intro_c","Intro: Ammi sees her off at the door"],["p_gali","The gali: reverse out past Khala and Khan saab. \"Bohat khoob, aap tou expert hain.\""],["p_honk","The Honk: a tailgater, a honk monster, and a rhythm battle to honk back"],["p_nazar","Nazar: eyes everywhere at a red signal. Wipe, hide, or stare back."],["p_petrol","The petrol pump: an over-smart pump wala and a meter that wasn't reset"],["p_tyre","The Tyre: put the cards in order before the helpers take over"]];
+const scr=$("#scr");let si=0,sT=0,started=false;
+scr.innerHTML=TVS.map(([f],i)=>`<img class="${i?"":"on"}" src="${LL+f}.jpg" alt="${TVS[i][1].replace(/"/g,"")}" ${i?'loading="lazy"':""}>`).join("")+`<button class="start" id="startBtn">Press start</button>`;
+$("#thumbs").innerHTML=TVS.map(([f,c],i)=>`<button aria-pressed="${!i}" aria-label="${c.replace(/"/g,"")}"><img src="${LL+f}.jpg" alt="" loading="lazy"></button>`).join("");
+const imgs=[...scr.querySelectorAll("img")],tb=[...document.querySelectorAll("#thumbs button")];
+const show=i=>{si=i;imgs.forEach((m,k)=>m.classList.toggle("on",k===i));tb.forEach((b,k)=>b.setAttribute("aria-pressed",String(k===i)));$("#scrCap").textContent=TVS[i][1];if(started)$("#startBtn").style.display="none"};
+const auto=()=>{clearInterval(sT);sT=setInterval(()=>show((si+1)%TVS.length),3200)};
+$("#startBtn").onclick=e=>{e.stopPropagation();honk();started=true;show(1);auto()};
+scr.addEventListener("click",()=>{if(!started)return $("#startBtn").click();show((si+1)%TVS.length);auto()});
+tb.forEach((b,i)=>b.onclick=()=>{started=true;show(i);auto()});
+show(0);
+
+
+/* confetti + packing peanuts */
+const cv=$("#conf"),cx=cv.getContext("2d");let bits=[],raf=0;
+function burst({x,y,peanut,n}){
+  if(RM)return;cv.width=innerWidth;cv.height=innerHeight;
+  const cols=peanut?["#fffaf0","#f3e6cc","#e9d3a6"]:["#ff5b14","#c8f53a","#8a5cf5","#fff","#1f6f7a","#d9984f"];
+  for(let i=0;i<(n||150);i++)bits.push({x:x??innerWidth/2,y:y??innerHeight*.55,vx:(Math.random()-.5)*(peanut?12:18),vy:Math.random()*-15-5,s:Math.random()*8+(peanut?9:5),r:Math.random()*6,c:cols[i%cols.length],l:peanut?100:120,p:peanut});
+  if(!raf)tick();
+}
+function tick(){
+  cx.clearRect(0,0,cv.width,cv.height);bits=bits.filter(b=>b.l-->0);
+  bits.forEach(b=>{b.vy+=.45;b.x+=b.vx;b.y+=b.vy;b.vx*=.99;b.r+=b.p?.08:.2;cx.save();cx.translate(b.x,b.y);cx.rotate(b.r);cx.fillStyle=b.c;
+    if(b.p){cx.strokeStyle="rgba(120,80,30,.35)";cx.beginPath();cx.ellipse(-b.s*.35,0,b.s*.45,b.s*.32,0,0,7);cx.ellipse(b.s*.35,0,b.s*.45,b.s*.32,0,0,7);cx.fill();cx.stroke()}
+    else cx.fillRect(-b.s/2,-b.s/4,b.s,b.s/2);cx.restore()});
+  raf=bits.length?requestAnimationFrame(tick):0;if(!raf)cx.clearRect(0,0,cv.width,cv.height);
+}
+$("#thx").onclick=()=>{sfx.ding();burst({})};
+$("#copy").onclick=async e=>{try{await navigator.clipboard.writeText("hello@hawramoiz.com");e.target.textContent="Copied!"}catch{e.target.textContent="Copy failed, select it above"}setTimeout(()=>e.target.textContent="Copy email",1800)};
+}
+</script>
+</body>
+</html>
