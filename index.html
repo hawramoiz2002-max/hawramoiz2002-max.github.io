@@ -389,8 +389,8 @@ $("#rt").innerHTML=`<div class="tape side-tape"></div>`+
 $("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up<br>(mostly)")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
 
 const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
-$("#cl").innerHTML=`<div class="deco"><img data-s="0" src="img/stk/tl_safa.png" alt="" style="width:66%;left:8%;top:20px;rotate:-6deg"><img data-s="1" src="img/stk/tl_car.png" alt="" style="width:74%;left:10%;top:350px;rotate:6deg;animation-delay:-1.3s"><img data-s="2" src="img/stk/kid1.png" alt="" style="width:40%;left:30%;top:560px;rotate:-5deg;animation-delay:-2.6s"></div>`+[0,1,2].map(i=>parcel(P[i],i)).join("");
-$("#cr").innerHTML=`<div class="deco"><img data-s="3" src="img/stk/sur1.png" alt="" style="width:52%;left:30%;top:40px;rotate:9deg;animation-delay:-.8s"><img data-s="4" src="img/stk/tl_aunty.png" alt="" style="width:62%;left:12%;top:300px;rotate:-6deg;animation-delay:-2s"><img data-s="5" src="img/stk/tl_gola.png" alt="" style="width:66%;left:22%;top:560px;rotate:4deg;animation-delay:-3s"></div>`+[3,4,5].map(i=>parcel(P[i],i)).join("");
+$("#cl").innerHTML=[0,1,2].map(i=>parcel(P[i],i)).join("");
+$("#cr").innerHTML=[3,4,5].map(i=>parcel(P[i],i)).join("");
 document.querySelectorAll(".parcel").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.i)});
 
 const scene=$("#scene"),box=$("#box"),shk=$("#shk"),order=[0,3,1,4,2,5];
