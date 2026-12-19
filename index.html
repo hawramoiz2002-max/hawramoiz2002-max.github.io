@@ -434,7 +434,7 @@ function pull(extra){
   hop();fly(i);
   if(out.size==6)done();else hint(`${extra||""}${P[i].say} (${out.size} of 6)`);
 }
-$("#all").onclick=()=>{if(busy)return;if(!opened)openBox(true);busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}sfx.whoosh();left.forEach((k,n)=>setTimeout(()=>{fly(k,true);if(n==left.length-1){busy=false;done(true)}},(RM?0:350)+n*110))};
+$("#all").onclick=()=>{if(busy)return;if(!opened)openBox();busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}left.forEach((k,n)=>setTimeout(()=>{hop();fly(k);if(n==left.length-1){busy=false;done()}},(RM?0:450)+n*230))};
 $("#pack").onclick=()=>{
   if(busy||!opened)return;busy=true;const b=boxPt();const list=[...out];sfx.whoosh();
   list.forEach((i,n)=>setTimeout(()=>{const slot=$("#s"+i),card=slot.querySelector(".parcel"),c=card.getBoundingClientRect();
