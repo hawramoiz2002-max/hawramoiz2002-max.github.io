@@ -62,7 +62,6 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .thlink{display:inline-block;margin-top:6px;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none;transform:rotate(-1.5deg)}
 .lead{max-width:30em;margin:0 auto 6px;color:var(--soft);text-wrap:pretty}
 #hint{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
-.alllink{display:block;width:max-content;margin:10px auto 0;font-weight:500;font-size:15px;color:var(--soft);text-underline-offset:3px}.alllink:hover{color:var(--bk)}
 .ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .tip{font-size:14px;color:var(--soft);margin-top:14px}
 @media(max-width:1000px){.deco{display:none}.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"c c" "l r"}.cc{position:static}.cl,.cr{padding-top:0}}
@@ -124,23 +123,14 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .lab .k{font-size:14px;color:#5e5563;margin-top:4px;font-weight:500;padding-right:66px}
 .bar{height:22px;margin-top:10px;width:62%;background:repeating-linear-gradient(90deg,#1b1320 0 2px,transparent 2px 4px,#1b1320 4px 5px,transparent 5px 8px,#1b1320 8px 11px,transparent 11px 13px)}
 .stamp{position:absolute;right:10px;top:30px;width:66px;height:66px;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:900;font-size:12px;letter-spacing:0;line-height:1;transform:rotate(-14deg);padding:6px;opacity:.9}
-.idx{max-width:1180px;margin:70px auto 0;scroll-margin-top:20px}
-.idh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:3px solid var(--bk);padding-bottom:12px;margin-bottom:20px}
-.idh h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.02em}.idh p{margin:0;color:var(--soft)}
-.idl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
-.idl button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;background:#fff;border:3px solid var(--bk);border-radius:16px;overflow:hidden;box-shadow:5px 5px 0 var(--bk);transition:transform .15s,box-shadow .15s}
-.idl button:hover,.idl button:focus-visible{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--c)}
-.idl img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:3px solid var(--bk)}
-.idl .m{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px 14px;color:#1b1320}
-.idl b{font-family:"Bricolage Grotesque";font-weight:800;font-size:21px}.idl small{font-size:13px;color:#5e5563;white-space:nowrap}
 </style>
-<main class="stage">
+<main class="stage" id="work">
   <div class="wrap">
     <div class="cc">
       <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="40"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio…</textPath></text></svg>
       <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Unboxing Hawra Moiz's portfolio</h1>
       <p class="lead">Communication design student, interaction design major. Six projects packed inside: apps, board games, card decks and a&nbsp;whole&nbsp;campaign.</p>
-      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a><a href="#work" class="alllink">or browse all projects</a>
+      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a>
       <div class="scene closed" id="scene" role="button" tabindex="0" aria-label="The portfolio box. Press Enter to open it and pull out projects. Arrow keys spin it.">
         <div class="shadow"></div>
         <div class="shk" id="shk"><div class="box" id="box">
@@ -157,10 +147,6 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
     <div class="cl" id="cl"></div>
     <div class="cr" id="cr"></div>
   </div>
-  <section class="idx" id="work" aria-labelledby="wT">
-    <div class="idh"><h2 id="wT">All projects</h2><p>Prefer to skip the box? Every project is here too.</p></div>
-    <ul class="idl" id="idl"></ul>
-  </section>
 </main>
 
 <style>
@@ -404,8 +390,6 @@ $("#rt").innerHTML=`<div class="tape side-tape"></div>`+
 $("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up<br>(mostly)")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
 
 const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
-$("#idl").innerHTML=P.map((p,i)=>`<li><button data-i="${i}" style="--c:${p.c}"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="m"><b>${p.t}</b><small>${p.tag}</small></span></button></li>`).join("");
-document.querySelectorAll("#idl button").forEach(b=>b.onclick=()=>openP(+b.dataset.i));
 $("#cl").innerHTML=[0,1,2].map(i=>parcel(P[i],i)).join("");
 $("#cr").innerHTML=[3,4,5].map(i=>parcel(P[i],i)).join("");
 document.querySelectorAll(".parcel").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.i)});
