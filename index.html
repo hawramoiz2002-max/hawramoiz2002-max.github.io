@@ -132,7 +132,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .lab h3{font-size:24px;padding-right:64px}
 .lab .k{font-size:14px;color:#5e5563;margin-top:4px;font-weight:500;padding-right:66px}
 .bar{height:22px;margin-top:10px;width:62%;background:repeating-linear-gradient(90deg,#1b1320 0 2px,transparent 2px 4px,#1b1320 4px 5px,transparent 5px 8px,#1b1320 8px 11px,transparent 11px 13px)}
-.stamp{position:absolute;right:10px;top:30px;width:66px;height:66px;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:900;font-size:12px;letter-spacing:0;line-height:1;transform:rotate(-14deg);padding:6px;opacity:.9}
+.stamp{position:absolute;right:8px;top:26px;width:74px;height:74px;box-sizing:border-box;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:800;font-size:11.5px;letter-spacing:0;line-height:1.05;transform:rotate(-14deg);padding:8px;opacity:.9}
 </style>
 <main class="stage" id="work">
   <div class="wrap">
@@ -397,7 +397,7 @@ $("#rt").innerHTML=`<div class="tape side-tape"></div>`+
   `<img src="img/stk/sur2.png" alt="" style="position:absolute;right:8%;top:38%;width:38%;transform:rotate(8deg)">`;
 $("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
 
-const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
+const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp"><span>${p.tag.replace("App + design system","App +<br>design<br>system").replace(" + ","<br>+ ").replace(/^(\w+) (\w+)$/,"$1<br>$2")}</span></span></div></button></div>`;
 $("#cl").innerHTML=[0,1,2].map(i=>parcel(P[i],i)).join("");
 $("#cr").innerHTML=[3,4,5].map(i=>parcel(P[i],i)).join("");
 document.querySelectorAll(".parcel").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.i)});
