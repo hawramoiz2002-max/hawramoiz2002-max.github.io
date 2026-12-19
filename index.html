@@ -55,12 +55,12 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .deco{position:absolute;inset:0;pointer-events:none}.deco img{position:absolute;filter:drop-shadow(0 8px 10px rgba(0,0,0,.25));transition:opacity .4s,transform .4s;animation:bob 4s ease-in-out infinite}.deco img.off{opacity:0;transform:scale(.6)}
 @keyframes bob{50%{translate:0 -10px}}
 @media(min-width:1001px){.slot .empty{display:none}}
-.arc{width:100%;max-width:640px;height:auto;display:block;margin:0 auto 14px}
+.arc{width:100%;max-width:640px;height:auto;display:block;margin:0 auto}
 .arc text{font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:0;fill:var(--pu)}
 :root[data-theme=dark] .arc text{fill:var(--li)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .arc text{fill:var(--li)}}
-.thlink{display:inline-block;margin-top:6px;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none;transform:rotate(-1.5deg)}
-.lead{max-width:30em;margin:0 auto 6px;color:var(--soft);text-wrap:pretty}
+.thlink{display:inline-block;margin-top:19px;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none}
+.lead{max-width:30em;margin:clamp(-8px,calc(3px - .76vw),0px) auto 0;color:var(--soft);text-wrap:pretty}
 #hint{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
 .ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .tip{font-size:14px;color:var(--soft);margin-top:14px}
@@ -73,6 +73,16 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .shk{transform-style:preserve-3d}
 .closed .shk{animation:wig 3.2s ease-in-out infinite}
 @keyframes wig{0%,78%,100%{transform:none}82%{transform:rotate(-3deg) translateY(-6px)}86%{transform:rotate(3deg)}90%{transform:rotate(-2deg) translateY(-3px)}94%{transform:rotate(1deg)}}
+.closed .ff{animation:peek 3.2s ease-in-out infinite}.closed .fb{animation:peekb 3.2s ease-in-out infinite}
+@keyframes peek{0%,70%,100%{transform:translateY(-1px) translateZ(calc(var(--d)/2)) rotateX(-90deg)}78%,84%{transform:translateY(-1px) translateZ(calc(var(--d)/2)) rotateX(-118deg)}}
+@keyframes peekb{0%,72%,100%{transform:translateY(-1px) translateZ(calc(var(--d)/-2)) rotateX(90deg)}80%,86%{transform:translateY(-1px) translateZ(calc(var(--d)/-2)) rotateX(112deg)}}
+.closed:hover .ff{animation:none;transform:translateY(-1px) translateZ(calc(var(--d)/2)) rotateX(-125deg)}.closed:hover .fb{animation:none;transform:translateY(-1px) translateZ(calc(var(--d)/-2)) rotateX(118deg)}
+.openme{position:absolute;z-index:5;left:calc(50% + var(--w)*.36);top:calc(var(--w)*.15);background:var(--li);color:var(--bk);border:3px solid var(--bk);border-radius:12px;padding:6px 14px;font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(16px,1.6vw,20px);white-space:nowrap;box-shadow:3px 3px 0 var(--bk);pointer-events:none;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
+.openme::after{content:"";position:absolute;left:14px;bottom:-14px;border:9px solid transparent;border-top-color:var(--bk);border-right-color:var(--bk);border-width:7px 9px}
+.closed .openme{opacity:1;transform:none;animation:omb 1.6s ease-in-out infinite}
+@keyframes omb{50%{transform:translateY(-6px)}}
+@media(max-width:560px){.openme{left:auto;right:4%;top:0}}
+@media(prefers-reduced-motion:reduce){.closed .ff,.closed .fb,.closed .openme{animation:none}}
 .hop{animation:hop .4s ease}@keyframes hop{40%{transform:translateY(-14px) scale(1.04,.96)}}
 .box{position:relative;width:var(--w);height:var(--h);transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(var(--ry,-36deg))}
 .f{position:absolute;left:0;top:0;width:var(--w);height:var(--h);background:var(--kr);backface-visibility:hidden;overflow:hidden;background-image:linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px);background-size:7px 100%}
@@ -127,20 +137,20 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 <main class="stage" id="work">
   <div class="wrap">
     <div class="cc">
-      <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="40"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio…</textPath></text></svg>
+      <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="40"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio</textPath></text></svg>
       <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Unboxing Hawra Moiz's portfolio</h1>
-      <p class="lead">Communication design student, interaction design major. Six projects packed inside: apps, board games, card decks and a&nbsp;whole&nbsp;campaign.</p>
-      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a>
+      <p class="lead">I'm Hawra, a communication design student at IVS, majoring in interaction design. Six of my projects are in this&nbsp;box.</p>
+      <a href="#thesis" class="thlink">Skip to my thesis ↓</a>
       <div class="scene closed" id="scene" role="button" tabindex="0" aria-label="The portfolio box. Press Enter to open it and pull out projects. Arrow keys spin it.">
-        <div class="shadow"></div>
+        <div class="shadow"></div><div class="openme" aria-hidden="true">Open me!</div>
         <div class="shk" id="shk"><div class="box" id="box">
           <div class="f in ibt"></div><div class="f in ifr"></div><div class="f in ibk"></div><div class="f in irt"></div><div class="f in ilt"></div>
           <div class="f bt"></div><div class="f bk"></div><div class="f lt" id="lt"></div><div class="f rt" id="rt"></div><div class="f fr" id="fr"></div>
           <div class="fl fsr"></div><div class="fl fsl"></div>
-          <div class="fl ff"><div class="tape">handle with play</div></div><div class="fl fb"><div class="tape">handle with play</div></div>
+          <div class="fl ff"><div class="tape">open here</div></div><div class="fl fb"><div class="tape">open here</div></div>
         </div></div>
       </div>
-      <div id="hint" aria-live="polite">Click the box to rip the tape</div>
+      <div id="hint" aria-live="polite">Click the box to open it</div>
       <div class="ctr"><button class="btn" id="all">Empty it all</button><button class="btn w" id="pack">Pack it back</button></div>
       <p class="tip">Drag the box to spin it. Shake it hard and something might fall out.</p>
     </div>
@@ -192,8 +202,8 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 </style>
 <section class="band th" id="thesis" aria-labelledby="thT">
   <div class="in-w">
-    <span class="pri">Priority parcel · the main item</span>
-    <div class="top2"><img class="logo2" src="img/ll/logo_final.png" alt=""><div><h2 id="thT" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ladees Loug</h2><p class="sub" style="font-size:clamp(18px,2vw,22px);max-width:16em">My thesis, and a game. Communication Design, interaction design major.</p></div></div>
+    <span class="pri">Thesis, 2026</span>
+    <div class="top2"><img class="logo2" src="img/ll/logo_final.png" alt=""><div><h2 id="thT" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ladees Loug</h2><p class="sub" style="font-size:clamp(18px,2vw,22px);max-width:16em">My thesis project: a game about getting around Karachi as a woman.</p></div></div>
 
     <div class="tv">
       <div class="scr" id="scr"></div>
@@ -255,13 +265,12 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
           <tr><td>Apps designed (SocialSync, Tickit, Learning Ka Wheel app + site)</td><td>×3</td></tr>
           <tr><td>Board and card games (The Lost Toy Society, Save the Sur)</td><td>×2</td></tr>
           <tr><td>Design system built from scratch</td><td>×1</td></tr>
-          <tr><td>Film art directed (a brand new role)</td><td>×1</td></tr>
+          <tr><td>Film, as art director</td><td>×1</td></tr>
           <tr><td>Store flow redesigned through interviews, site visits and card sorting</td><td>×1</td></tr>
-          <tr><td>Card decks, packaging, logos and illustrations</td><td>lots</td></tr>
-          <tr><td>Playtests</td><td>too many to count</td></tr>
+          <tr><td>Card decks, packaging, logos and illustrations</td><td>several</td></tr>
         </table>
         <div class="tot"><span>Total</span><span>6 projects</span></div>
-        <p class="note">Shipped from the Department of Communication Design, Indus Valley School of Art and Architecture. Contents may make you want to play a board game.</p>
+        <p class="note">Shipped from the Department of Communication Design, Indus Valley School of Art and Architecture.</p>
         <div class="bar"></div>
       </div>
     </div>
@@ -289,7 +298,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 </style>
 <section class="band wrapband">
   <div class="in-w">
-    <div class="hd"><div><h2>Leftover bubble wrap</h2><p>Every good parcel comes with some. Pop them one by one, or hold and drag to pop a whole row.</p></div>
+    <div class="hd"><div><h2>Leftover bubble wrap</h2><p>Pop them one by one, or hold and drag across a row.</p></div>
       <div class="bwstat"><span id="bwn">0 popped</span><button class="btn" id="bwr">Fresh sheet</button></div></div>
     <div class="bw" id="bw"></div>
     <div id="bwmsg" aria-live="polite"></div>
@@ -306,9 +315,8 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 </style>
 <footer class="foot" id="hi">
   <div class="big" id="thx" title="Click me">Thankyou.</div>
-  <p>That's the whole box. If you've got a project, a studio spot or a game night, I'd love to hear from you.</p>
+  <p>If you're hiring, want to work together or just want to talk about games, email me.</p>
   <a class="mail" href="mailto:hawramoiz2002@gmail.com">hawramoiz2002@gmail.com</a>
-  <small>Placeholder address, swap in your real one</small>
   <div style="margin-top:22px"><button class="btn" id="copy">Copy email</button></div>
   <small style="margin-top:28px">© 2026 Hawra Moiz · Communication Design, Indus Valley School of Art and Architecture</small>
 </footer>
@@ -373,21 +381,21 @@ function noise(d,f1,f2,q=1,g=.3){const c=ac();if(!c)return;const n=c.sampleRate*
 const sfx={rip:()=>noise(.45,600,3800,1.4,.6),pop:()=>{tone(700,90,.07,"sine",.35);noise(.04,2500,1200,2,.25)},whoosh:()=>noise(.35,300,1800,.8,.35),land:()=>tone(170,55,.14,"triangle",.4),rattle:()=>{for(let i=0;i<4;i++)setTimeout(()=>noise(.05,900,700,3,.25),i*60)},ding:()=>{tone(880,880,.25,"sine",.18);setTimeout(()=>tone(1320,1320,.35,"sine",.15),120)},stick:()=>noise(.08,400,200,1,.3),thud:()=>tone(120,50,.2,"triangle",.5)};
 $("#snd").onclick=e=>{muted=!muted;e.target.textContent="Sound: "+(muted?"off":"on");e.target.setAttribute("aria-pressed",String(!muted))};
 
-const w1=["Thesis: Ladees Loug","Handle with play","Fragile: full of ideas","Shipped from Karachi","Interaction design inside","This side up (mostly)"],w2=["UI/UX","Board games","Art direction","Card design","Branding","User research","Design systems","Packaging"];
+const w1=["Thesis: Ladees Loug","Made in Karachi","Interaction design","Indus Valley School of Art and Architecture","Games, apps and campaigns"],w2=["UI/UX","Board games","Art direction","Card design","Branding","User research","Design systems","Packaging"];
 $("#t1").innerHTML=[...w1,...w1,...w1].map(w=>`<span>${w}</span><span>✶</span>`).join("");
 $("#t2").innerHTML=[...w2,...w2,...w2].map(w=>`<span>${w}</span><span>●</span>`).join("");
 
 const st=(css,html)=>`<div class="st" style="${css}">${html}</div>`;
 $("#fr").innerHTML=
   st("left:7%;top:12%;width:46%;height:30%;background:var(--pu);color:var(--li);border-radius:6px;font-size:calc(var(--w)*.07);transform:rotate(-4deg);padding:4px","Hawra Moiz<br>portfolio 2026")+
-  st("right:6%;top:8%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--li);color:var(--bk);font-size:calc(var(--w)*.055);transform:rotate(10deg)","IxD<br>inside")+
-  st("left:10%;bottom:10%;width:40%;height:26%;border:3px solid #d0231c;color:#d0231c;background:transparent;box-shadow:none;font-size:calc(var(--w)*.06);transform:rotate(6deg)","Fragile:<br>full of ideas")+
+  st("right:6%;top:8%;width:30%;aspect-ratio:1;border-radius:50%;background:var(--li);color:var(--bk);font-size:calc(var(--w)*.055);transform:rotate(10deg)","IxD")+
+  st("left:10%;bottom:10%;width:40%;height:26%;border:3px solid #d0231c;color:#d0231c;background:transparent;box-shadow:none;font-size:calc(var(--w)*.06);transform:rotate(6deg)","Fragile")+
   `<img src="img/stk/kid0.png" alt="" style="position:absolute;right:8%;bottom:4%;width:24%;transform:rotate(-8deg)">`+
   `<div class="tape side-tape" style="top:-2px;width:18%;height:22%"></div>`;
 $("#rt").innerHTML=`<div class="tape side-tape"></div>`+
   st("left:10%;top:44%;width:38%;aspect-ratio:1;border-radius:50%;background:var(--or);color:#1b0d05;font-size:calc(var(--w)*.05);transform:rotate(-12deg)","Shipped<br>from<br>Karachi")+
   `<img src="img/stk/sur2.png" alt="" style="position:absolute;right:8%;top:38%;width:38%;transform:rotate(8deg)">`;
-$("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up<br>(mostly)")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
+$("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
 
 const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
 $("#cl").innerHTML=[0,1,2].map(i=>parcel(P[i],i)).join("");
@@ -399,7 +407,7 @@ let opened=false,out=new Set(),busy=false;
 const hint=t=>$("#hint").textContent=t;
 const boxPt=()=>{const b=box.getBoundingClientRect();return{x:b.left+b.width/2,y:b.top+b.height*.2}};
 function hop(){shk.classList.remove("hop");void shk.offsetWidth;shk.classList.add("hop")}
-function openBox(q){opened=true;scene.classList.remove("closed");box.classList.add("ripped");if(!q)sfx.rip();setTimeout(()=>{box.classList.add("open");if(!q){const p=boxPt();burst({x:p.x,y:p.y,peanut:true,n:70})}},RM?0:250);hint("Ooh. Click again to pull something out")}
+function openBox(q){opened=true;scene.classList.remove("closed");box.classList.add("ripped");if(!q)sfx.rip();setTimeout(()=>{box.classList.add("open");if(!q){const p=boxPt();burst({x:p.x,y:p.y,peanut:true,n:70})}},RM?0:250);hint("Click again to take out a project")}
 function fly(i,q){
   const slot=$("#s"+i),card=slot.querySelector(".parcel");slot.classList.add("out");out.add(i);
   if(q){if(!RM)card.animate([{transform:"translateY(18px)",opacity:0},{transform:`rotate(${getComputedStyle(card).getPropertyValue("--r")})`,opacity:1}],{duration:500,easing:"ease-out"});return}
@@ -409,14 +417,14 @@ function fly(i,q){
   const dx=b.x-(c.left+c.width/2),dy=b.y-(c.top+c.height/2),r=getComputedStyle(card).getPropertyValue("--r");
   card.animate([{transform:`translate(${dx}px,${dy+40}px) scale(.12) rotate(-25deg)`,opacity:0},{transform:`translate(${dx*.55}px,${dy-160}px) scale(.75) rotate(14deg)`,opacity:1,offset:.45},{transform:`rotate(${r})`}],{duration:950,easing:"cubic-bezier(.25,.8,.25,1)"});
 }
-function done(q){hint("That's everything! Now scroll down for the main item: my thesis");setTimeout(()=>{sfx.ding();if(!q)burst({})},q?300:600)}
+function done(q){hint("That's all six. My thesis is further down.");setTimeout(()=>{sfx.ding();if(!q)burst({})},q?300:600)}
 function pull(extra){
   if(busy)return;
   if(!opened){openBox();return}
   const i=order.find(k=>!out.has(k));
-  if(i===undefined){hint("Box is empty! Pack it back to play again");hop();sfx.thud();return}
+  if(i===undefined){hint("The box is empty. Pack it back to start again.");hop();sfx.thud();return}
   hop();fly(i);
-  if(out.size==6)done();else hint(`${extra||""}${P[i].say} (${out.size} of 6)`);
+  if(out.size==6)done();else hint(`${P[i].t} (${out.size} of 6)`);
 }
 $("#all").onclick=()=>{if(busy)return;if(!opened)openBox();busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}left.forEach((k,n)=>setTimeout(()=>{hop();fly(k);if(n==left.length-1){busy=false;done()}},(RM?0:450)+n*230))};
 $("#pack").onclick=()=>{
@@ -425,7 +433,7 @@ $("#pack").onclick=()=>{
     const end=()=>{slot.classList.remove("out");};
     if(RM)return end();
     card.animate([{transform:getComputedStyle(card).transform},{transform:`translate(${b.x-(c.left+c.width/2)}px,${b.y-(c.top+c.height/2)}px) scale(.1) rotate(30deg)`,opacity:0}],{duration:500,easing:"ease-in"}).onfinish=end},n*120));
-  setTimeout(()=>{out.clear();box.classList.remove("open");setTimeout(()=>{box.classList.remove("ripped");scene.classList.add("closed");opened=false;busy=false;sfx.thud();hint("All packed and taped up. Click to open again")},RM?0:700)},(RM?0:list.length*120+500));
+  setTimeout(()=>{out.clear();box.classList.remove("open");setTimeout(()=>{box.classList.remove("ripped");scene.classList.add("closed");opened=false;busy=false;sfx.thud();hint("Packed. Click to open it again.")},RM?0:700)},(RM?0:list.length*120+500));
 };
 
 /* spin + shake */
@@ -434,7 +442,7 @@ scene.addEventListener("pointerdown",e=>{down=true;moved=0;sx=lastX=e.clientX;ba
 scene.addEventListener("pointermove",e=>{if(!down)return;const d=e.clientX-sx,v=e.clientX-lastX;lastX=e.clientX;moved=Math.max(moved,Math.abs(d));
   if(moved>6){scene.classList.add("dr");ry=base+d*.5;box.style.setProperty("--ry",ry+"deg")}
   if(Math.abs(v)>7){const dir=Math.sign(v);if(lastDir&&dir!==lastDir){const now=performance.now();flips=flips.filter(t=>now-t<700);flips.push(now);
-    if(flips.length>=4){flips=[];hop();if(!opened){sfx.rattle();hint("Something's rattling in there… click to open it")}else pull("You shook one loose! ")}}lastDir=dir}});
+    if(flips.length>=4){flips=[];hop();if(!opened){sfx.rattle();hint("Something moved inside. Click to open it.")}else pull("You shook one loose! ")}}lastDir=dir}});
 scene.addEventListener("pointerup",()=>{down=false;scene.classList.remove("dr");if(moved<=6)pull()});
 scene.addEventListener("keydown",e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();pull()}if(e.key=="ArrowLeft"||e.key=="ArrowRight"){ry+=e.key=="ArrowLeft"?-15:15;box.style.setProperty("--ry",ry+"deg")}});
 
