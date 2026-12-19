@@ -62,6 +62,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .thlink{display:inline-block;margin-top:19px;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;color:#fff;background:var(--pu);border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none}
 .lead{max-width:30em;margin:clamp(-8px,calc(3px - .76vw),0px) auto 0;color:var(--soft);text-wrap:pretty}
 #hint{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
+.lead .ivs{display:block;margin-top:6px;font-size:.8em;color:var(--soft);opacity:.85}
 .ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .tip{font-size:14px;color:var(--soft);margin-top:14px}
 @media(max-width:1000px){.deco{display:none}.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"c c" "l r"}.cc{position:static}.cl,.cr{padding-top:0}}
@@ -139,7 +140,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
     <div class="cc">
       <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="40"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio</textPath></text></svg>
       <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Unboxing Hawra Moiz's portfolio</h1>
-      <p class="lead">I'm Hawra, a communication design student at IVS, majoring in interaction design. Six of my projects are in this&nbsp;box.</p>
+      <p class="lead">I'm Hawra, and I like making things you can play with: board games, card decks, apps, and a whole game about getting around Karachi. Six of them are packed in&nbsp;here. <span class="ivs">Interaction&nbsp;design,&nbsp;IVS</span></p>
       <a href="#thesis" class="thlink">Skip to my thesis ↓</a>
       <div class="scene closed" id="scene" role="button" tabindex="0" aria-label="The portfolio box. Press Enter to open it and pull out projects. Arrow keys spin it.">
         <div class="shadow"></div><div class="openme" aria-hidden="true">Open me!</div>
