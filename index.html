@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unboxing Hawra Moiz</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&family=Outfit:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Outfit:wght@400;500;700&display=swap">
 <style>
 /* VOICE: a parcel arriving, loud and handmade, the joy of tearing tape and popping bubble wrap
    IDEA: the portfolio is a shipping box: rip it open, shake it, pull parcels out, peel stickers, pop the packing
    PICTURE: a 3D cardboard box covered in stickers that you can spin, shake and open; projects arc out onto the table
-   COLOUR and TYPE: kraft brown on grid paper, her purple tape, orange, teal and lime; Inter Tight 800-900 tight + Outfit
+   COLOUR and TYPE: kraft brown on grid paper, her purple tape, orange, teal and lime; Bricolage Grotesque 700-800, normal tracking + Outfit
    LAYOUT: box centre stage with parcels either side; then packing slip + sticker sheet on cardboard, bubble wrap, footer */
 :root{color-scheme:light dark;--bg:light-dark(#fbfaf5,#16121b);--grid:light-dark(#dde6f1,#2a2433);--ink:light-dark(#1b1320,#f6efe6);--soft:light-dark(#5e5563,#b9aebf);--kr:#d9984f;--kr2:#c07f3a;--kr3:#8c5a27;--pu:#3b1d73;--or:#ff5b14;--li:#c8f53a;--te:#1f6f7a;--bk:#0f0d12}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;background:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
-h1,h2,h3{font-family:"Inter Tight",sans-serif;font-weight:800;letter-spacing:-.045em;line-height:1;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1;margin:0;text-wrap:balance}
 h2{font-size:clamp(34px,5vw,52px)}
 button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:3px}
 .btn{min-height:48px;padding:10px 22px;border:3px solid var(--bk);border-radius:999px;background:var(--li);color:var(--bk);font-weight:700;box-shadow:4px 4px 0 var(--bk);transition:transform .15s,box-shadow .15s}
@@ -30,20 +30,21 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 
 <style>
 .tapes{position:relative;height:118px;overflow:hidden}
-.strip{position:absolute;left:-5%;width:110%;white-space:nowrap;overflow:hidden;padding:9px 0;font-family:"Inter Tight";font-weight:800;font-size:20px;letter-spacing:-.02em;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.strip{position:absolute;left:-5%;width:110%;white-space:nowrap;overflow:hidden;padding:9px 0;font-family:"Bricolage Grotesque";font-weight:800;font-size:20px;letter-spacing:0;box-shadow:0 4px 10px rgba(0,0,0,.18)}
 .strip div{display:inline-block;animation:run 30s linear infinite}.strip span{margin:0 18px}
 .s1{top:18px;background:var(--pu);color:var(--li);transform:rotate(-2deg)}
 .s2{top:62px;background:var(--or);color:#1b0d05;transform:rotate(1.5deg)}.s2 div{animation-direction:reverse}
 @keyframes run{to{transform:translateX(-50%)}}
 .top{position:absolute;z-index:3;top:8px;left:max(5vw,16px);right:max(5vw,16px);display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
 .top>*{pointer-events:auto}
-.logo{font-family:"Inter Tight";font-weight:900;font-size:22px;letter-spacing:-.05em;background:#fff;color:var(--bk);padding:2px 12px;border:3px solid var(--bk);border-radius:999px;transform:rotate(-4deg)}
+.logo{font-family:"Bricolage Grotesque";font-weight:900;font-size:22px;letter-spacing:-.02em;background:#fff;color:var(--bk);padding:2px 12px;border:3px solid var(--bk);border-radius:999px;transform:rotate(-4deg)}
+.nav{display:flex;gap:6px;background:#fff;border:3px solid var(--bk);border-radius:999px;padding:4px}.nav a{font-family:"Bricolage Grotesque";font-weight:700;font-size:15px;color:var(--bk);text-decoration:none;padding:5px 12px;border-radius:999px}.nav a:hover,.nav a:focus-visible{background:var(--li)}@media(max-width:700px){.nav{display:none}}
 #snd{min-height:40px;padding:4px 14px;border:3px solid var(--bk);border-radius:999px;background:#fff;color:var(--bk);font-weight:700;font-size:15px;transform:rotate(3deg)}
 </style>
 <div class="tapes">
   <div class="strip s1" aria-hidden="true"><div id="t1"></div></div>
   <div class="strip s2" aria-hidden="true"><div id="t2"></div></div>
-  <div class="top"><span class="logo">Hawra.</span><button id="snd" aria-pressed="true">Sound: on</button></div>
+  <div class="top"><span class="logo">Hawra.</span><nav class="nav" aria-label="Sections"><a href="#work">Projects</a><a href="#thesis">Thesis</a><a href="#about">About</a><a href="#hi">Contact</a></nav><button id="snd" aria-pressed="true">Sound: on</button></div>
 </div>
 
 <style>
@@ -55,12 +56,13 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 @keyframes bob{50%{translate:0 -10px}}
 @media(min-width:1001px){.slot .empty{display:none}}
 .arc{width:100%;max-width:640px;height:auto;display:block;margin:0 auto 14px}
-.arc text{font-family:"Inter Tight";font-weight:900;letter-spacing:-1.5px;fill:var(--pu)}
+.arc text{font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:0;fill:var(--pu)}
 :root[data-theme=dark] .arc text{fill:var(--li)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .arc text{fill:var(--li)}}
-.thlink{display:inline-block;margin-top:6px;font-weight:800;font-family:"Inter Tight";letter-spacing:-.02em;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none;transform:rotate(-1.5deg)}
+.thlink{display:inline-block;margin-top:6px;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;color:#1d0716;background:#ec3fa0;border:2.5px solid var(--bk);border-radius:999px;padding:4px 14px;text-decoration:none;transform:rotate(-1.5deg)}
 .lead{max-width:30em;margin:0 auto 6px;color:var(--soft);text-wrap:pretty}
-#hint{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
+#hint{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;min-height:2.4em;margin:4px auto 10px;max-width:22em;display:grid;place-items:center}
+.alllink{display:block;width:max-content;margin:10px auto 0;font-weight:500;font-size:15px;color:var(--soft);text-underline-offset:3px}.alllink:hover{color:var(--bk)}
 .ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .tip{font-size:14px;color:var(--soft);margin-top:14px}
 @media(max-width:1000px){.deco{display:none}.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"c c" "l r"}.cc{position:static}.cl,.cr{padding-top:0}}
@@ -98,14 +100,14 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .open .fsr{transform:rotateY(90deg) translateZ(calc(var(--w)/2)) rotateX(-205deg)}
 .open .fsl{transform:rotateY(-90deg) translateZ(calc(var(--w)/2)) rotateX(-205deg)}
 .tape{position:absolute;background:linear-gradient(180deg,rgba(255,230,170,.75),rgba(230,180,90,.75));box-shadow:inset 0 0 0 1px rgba(150,90,20,.25);transition:opacity .3s,transform .4s}
-.fl .tape{left:-2px;right:-2px;bottom:0;height:22%;display:grid;place-items:center;font-family:"Inter Tight";font-weight:900;font-size:calc(var(--w)*.05);color:var(--pu);letter-spacing:-.02em;white-space:nowrap}
+.fl .tape{left:-2px;right:-2px;bottom:0;height:22%;display:grid;place-items:center;font-family:"Bricolage Grotesque";font-weight:900;font-size:calc(var(--w)*.05);color:var(--pu);letter-spacing:0;white-space:nowrap}
 .side-tape{left:50%;top:0;width:18%;height:38%;transform:translateX(-50%);transform-origin:top}
 .ripped .tape{opacity:0}.ripped .side-tape{transform:translateX(-50%) scaleY(0)}
-.st{position:absolute;display:grid;place-items:center;text-align:center;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;box-shadow:0 2px 3px rgba(0,0,0,.25)}
+.st{position:absolute;display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.01em;line-height:.95;box-shadow:0 2px 3px rgba(0,0,0,.25)}
 .st img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .slot{position:relative;min-height:240px}
 .empty{position:absolute;inset:0;border:3px dashed color-mix(in srgb,var(--ink) 30%,transparent);border-radius:18px;display:grid;place-items:center;align-content:center;gap:4px;color:var(--soft);font-weight:700;font-size:15px;text-align:center;padding:12px;transition:opacity .3s}
-.empty b{font-family:"Inter Tight";font-size:44px;letter-spacing:-.05em;opacity:.35}
+.empty b{font-family:"Bricolage Grotesque";font-size:44px;letter-spacing:-.02em;opacity:.35}
 .slot.out .empty{opacity:0}
 .parcel{position:relative;display:block;width:100%;text-align:left;padding:0;border:3px solid var(--bk);border-radius:16px;background:#fff;color:#1b1320;overflow:hidden;box-shadow:6px 6px 0 var(--c);visibility:hidden;transition:box-shadow .2s;transform:rotate(var(--r,0deg))}
 .slot.out .parcel{visibility:visible}
@@ -121,15 +123,24 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .lab h3{font-size:24px;padding-right:64px}
 .lab .k{font-size:14px;color:#5e5563;margin-top:4px;font-weight:500;padding-right:66px}
 .bar{height:22px;margin-top:10px;width:62%;background:repeating-linear-gradient(90deg,#1b1320 0 2px,transparent 2px 4px,#1b1320 4px 5px,transparent 5px 8px,#1b1320 8px 11px,transparent 11px 13px)}
-.stamp{position:absolute;right:10px;top:30px;width:66px;height:66px;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Inter Tight";font-weight:900;font-size:12px;letter-spacing:-.02em;line-height:1;transform:rotate(-14deg);padding:6px;opacity:.9}
+.stamp{position:absolute;right:10px;top:30px;width:66px;height:66px;border-radius:50%;border:3px solid var(--c2);color:var(--c2);display:grid;place-items:center;text-align:center;font-family:"Bricolage Grotesque";font-weight:900;font-size:12px;letter-spacing:0;line-height:1;transform:rotate(-14deg);padding:6px;opacity:.9}
+.idx{max-width:1180px;margin:70px auto 0;scroll-margin-top:20px}
+.idh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;border-bottom:3px solid var(--bk);padding-bottom:12px;margin-bottom:20px}
+.idh h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.02em}.idh p{margin:0;color:var(--soft)}
+.idl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.idl button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;background:#fff;border:3px solid var(--bk);border-radius:16px;overflow:hidden;box-shadow:5px 5px 0 var(--bk);transition:transform .15s,box-shadow .15s}
+.idl button:hover,.idl button:focus-visible{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--c)}
+.idl img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-bottom:3px solid var(--bk)}
+.idl .m{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px 14px;color:#1b1320}
+.idl b{font-family:"Bricolage Grotesque";font-weight:800;font-size:21px}.idl small{font-size:13px;color:#5e5563;white-space:nowrap}
 </style>
 <main class="stage">
   <div class="wrap">
     <div class="cc">
-      <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="44"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio…</textPath></text></svg>
+      <svg class="arc" viewBox="0 0 600 170" aria-hidden="true"><defs><path id="ap" d="M20 165 Q300 -25 580 165"/></defs><text font-size="40"><textPath href="#ap" startOffset="50%" text-anchor="middle">Unboxing Hawra's portfolio…</textPath></text></svg>
       <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Unboxing Hawra Moiz's portfolio</h1>
       <p class="lead">Communication design student, interaction design major. Six projects packed inside: apps, board games, card decks and a&nbsp;whole&nbsp;campaign.</p>
-      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a>
+      <a href="#thesis" class="thlink">Plus the main item: my thesis ↓</a><a href="#work" class="alllink">or browse all projects</a>
       <div class="scene closed" id="scene" role="button" tabindex="0" aria-label="The portfolio box. Press Enter to open it and pull out projects. Arrow keys spin it.">
         <div class="shadow"></div>
         <div class="shk" id="shk"><div class="box" id="box">
@@ -146,22 +157,26 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
     <div class="cl" id="cl"></div>
     <div class="cr" id="cr"></div>
   </div>
+  <section class="idx" id="work" aria-labelledby="wT">
+    <div class="idh"><h2 id="wT">All projects</h2><p>Prefer to skip the box? Every project is here too.</p></div>
+    <ul class="idl" id="idl"></ul>
+  </section>
 </main>
 
 <style>
 .th{--pl:#3a1648;--pl2:#4e2063;--mg:#d0268f;--lv:#a98be6;--yl:#1d8a8a;background:var(--pl);color:#fff;border-block:3px solid var(--bk);position:relative;overflow:hidden;background-image:radial-gradient(circle at 85% 8%,rgba(208,38,143,.35),transparent 40%),radial-gradient(circle at 5% 60%,rgba(169,139,230,.18),transparent 35%)}
 .th .in-w{position:relative}
-.th .pri{display:inline-flex;background:var(--yl);color:#fff;font-weight:800;font-family:"Inter Tight";letter-spacing:-.02em;padding:6px 16px;border-radius:999px;border:3px solid var(--bk);transform:rotate(-2deg)}
+.th .pri{display:inline-flex;background:var(--yl);color:#fff;font-weight:800;font-family:"Bricolage Grotesque";letter-spacing:0;padding:6px 16px;border-radius:999px;border:3px solid var(--bk);transform:rotate(-2deg)}
 .th .top2{display:flex;align-items:center;gap:clamp(14px,3vw,30px);flex-wrap:wrap;margin:18px 0 0}
 .th .logo2{width:clamp(220px,28vw,360px);transform:rotate(-3deg);filter:drop-shadow(8px 8px 0 var(--mg))}
-.th h2.big{font-size:clamp(52px,9vw,120px);letter-spacing:-.06em;line-height:.9;margin:0;color:#fff;text-shadow:5px 5px 0 var(--mg)}
+.th h2.big{font-size:clamp(52px,9vw,120px);letter-spacing:-.02em;line-height:.9;margin:0;color:#fff;text-shadow:5px 5px 0 var(--mg)}
 .th .sub{font-weight:700;font-size:18px;margin:6px 0 0;color:#e6d6f5}
 .th p{color:#f0e6f7}
 .tv{background:#120818;border:3px solid var(--bk);border-radius:28px;padding:clamp(10px,1.4vw,16px);box-shadow:10px 10px 0 var(--mg);margin:clamp(24px,4vw,40px) 0}
 .tv .scr{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#2a1032}
 .tv .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .5s}
 .tv .scr img.on{opacity:1}
-.tv .start{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);z-index:2;font-family:"Inter Tight";font-weight:900;letter-spacing:-.02em;font-size:clamp(16px,2vw,24px);background:var(--mg);color:#fff;border:3px solid var(--bk);border-radius:999px;padding:10px 26px;box-shadow:4px 4px 0 var(--bk);animation:blink 1.2s steps(2) infinite}
+.tv .start{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);z-index:2;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:0;font-size:clamp(16px,2vw,24px);background:var(--mg);color:#fff;border:3px solid var(--bk);border-radius:999px;padding:10px 26px;box-shadow:4px 4px 0 var(--bk);animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{filter:brightness(1.25);transform:translateX(-50%) scale(1.04)}}
 .tv .cap{color:#e6d6f5;font-size:16px;font-weight:600;padding:12px 6px 10px;min-height:2.6em}
 .thumbs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px}
@@ -171,18 +186,18 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .thumbs button:hover{opacity:1}
 .th .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
 .th .lede{font-size:clamp(19px,2vw,22px);line-height:1.45;max-width:34em;margin:0 0 14px}
-.th .quote{background:#fff;color:#2a1032;border:3px solid var(--bk);border-radius:20px;box-shadow:8px 8px 0 var(--lv);padding:22px 24px;transform:rotate(1.5deg);font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:clamp(22px,2.6vw,30px);line-height:1.15}
+.th .quote{background:#fff;color:#2a1032;border:3px solid var(--bk);border-radius:20px;box-shadow:8px 8px 0 var(--lv);padding:22px 24px;transform:rotate(1.5deg);font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:clamp(22px,2.6vw,30px);line-height:1.15}
 .th .quote small{display:block;font-family:Outfit;font-weight:500;letter-spacing:0;font-size:14px;color:#6b4a7a;margin-top:10px}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 0}
 .nums div{background:var(--pl2);border:3px solid var(--bk);border-radius:18px;padding:12px 14px;box-shadow:4px 4px 0 var(--bk)}
-.nums b{display:block;font-family:"Inter Tight";font-weight:900;letter-spacing:-.05em;font-size:clamp(36px,4.5vw,54px);line-height:1;color:var(--lv)}
+.nums b{display:block;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.02em;font-size:clamp(36px,4.5vw,54px);line-height:1;color:var(--lv)}
 .th h3.sec{font-size:clamp(30px,4vw,46px);margin:clamp(44px,6vw,72px) 0 18px}
 .chal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .chal figure{margin:0;background:#fff;color:#2a1032;border:3px solid var(--bk);border-radius:22px;overflow:hidden;box-shadow:6px 6px 0 var(--bk);cursor:pointer;transition:transform .2s}
 .chal figure:hover{transform:translateY(-5px) rotate(-.8deg)}
 .chal img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-bottom:3px solid var(--bk);background:#2a1032}
 .chal figcaption{padding:14px 16px 16px;font-size:15px;line-height:1.45}
-.chal b{display:block;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;font-size:24px;margin-bottom:4px}
+.chal b{display:block;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.01em;font-size:24px;margin-bottom:4px}
 .booth{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center;margin-top:clamp(44px,6vw,72px);background:var(--yl);color:#fff;border:3px solid var(--bk);border-radius:26px;padding:clamp(16px,2.6vw,26px);box-shadow:8px 8px 0 var(--mg)}
 .booth img{width:100%;border-radius:14px;border:3px solid var(--bk);display:block}
 .booth h3{font-size:clamp(28px,3.4vw,40px)}.th .booth p{color:#e3f4f3;margin:8px 0 0}
@@ -226,7 +241,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .slip table{width:100%;border-collapse:collapse}
 .slip td{padding:6px 0;border-bottom:1px dotted #cfc6b8;vertical-align:top}
 .slip td:last-child{text-align:right;font-weight:700;white-space:nowrap;padding-left:12px}
-.slip .tot{display:flex;justify-content:space-between;font-family:"Inter Tight";font-weight:900;font-size:22px;letter-spacing:-.03em;margin-top:12px}
+.slip .tot{display:flex;justify-content:space-between;font-family:"Bricolage Grotesque";font-weight:900;font-size:22px;letter-spacing:-.01em;margin-top:12px}
 .slip .note{margin-top:14px;color:#5e5563;font-size:14px}
 .slip .bar{width:70%;height:34px;margin:16px auto 0}
 .sheetbox h2{margin-bottom:8px}.sheetbox>p{margin:0 0 18px;max-width:30em}
@@ -236,9 +251,9 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 .peel .sk{width:86%;cursor:grab;user-select:none;-webkit-user-drag:none;transition:transform .2s;filter:drop-shadow(0 3px 3px rgba(0,0,0,.25))}
 .peel .sk:hover{transform:rotate(-6deg) scale(1.06)}
 .peel.gone .sk{visibility:hidden}
-.peel .tx{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;font-size:clamp(13px,1.5vw,18px);border:5px solid #fff;padding:6px}
+.peel .tx{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.01em;line-height:.95;font-size:clamp(13px,1.5vw,18px);border:5px solid #fff;padding:6px}
 .stuck{position:absolute;z-index:40;width:110px;cursor:grab;touch-action:none;user-select:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.3))}
-.stuck.tx2{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Inter Tight";font-weight:900;letter-spacing:-.04em;line-height:.95;font-size:18px;border:5px solid #fff;padding:6px}
+.stuck.tx2{display:grid;place-items:center;text-align:center;aspect-ratio:1;border-radius:50%;font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.01em;line-height:.95;font-size:18px;border:5px solid #fff;padding:6px}
 .sheetbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}
 .sheetbar span{font-weight:700}
 @media(max-width:520px){.sheet{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -284,7 +299,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 @keyframes squish{0%{transform:scale(1.15)}100%{transform:scale(.86)}}
 .bwstat{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .bwstat span{background:#0d3a40;border-radius:999px;padding:8px 16px;font-weight:700}
-#bwmsg{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;min-height:1.3em;margin-top:16px;color:var(--li)}
+#bwmsg{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;min-height:1.3em;margin-top:16px;color:var(--li)}
 </style>
 <section class="band wrapband">
   <div class="in-w">
@@ -297,7 +312,7 @@ button{font:inherit;cursor:pointer;color:inherit}:focus-visible{outline:3px soli
 
 <style>
 .foot{background:var(--bk);color:#fff;text-align:center;padding:clamp(48px,7vw,90px) 16px}
-.foot .big{font-family:"Inter Tight";font-weight:900;letter-spacing:-.06em;font-size:clamp(70px,15vw,210px);line-height:.95;color:var(--li);cursor:pointer;user-select:none;display:inline-block;transition:transform .2s}
+.foot .big{font-family:"Bricolage Grotesque";font-weight:900;letter-spacing:-.02em;font-size:clamp(70px,15vw,210px);line-height:.95;color:var(--li);cursor:pointer;user-select:none;display:inline-block;transition:transform .2s}
 .foot .big:hover{transform:rotate(-2deg) scale(1.03)}
 .foot p{max-width:32em;margin:18px auto;color:#cfc6d6;font-size:19px}
 .foot .mail{display:inline-block;font-size:clamp(20px,3vw,30px);font-weight:700;color:#fff;border-bottom:4px solid var(--or);text-decoration:none}
@@ -324,7 +339,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{from{tr
 .gn{display:flex;gap:8px;padding:6px 28px;align-items:center}.gn button{width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);background:transparent;font-weight:700}
 .gn span{font-size:14px;color:var(--soft);margin-left:6px}
 .mb{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding:10px 28px 30px}
-.mb h4{font-family:"Inter Tight";font-weight:800;letter-spacing:-.03em;font-size:22px;margin:12px 0 6px}
+.mb h4{font-family:"Bricolage Grotesque";font-weight:800;letter-spacing:-.01em;font-size:22px;margin:12px 0 6px}
 .mb p{margin:0 0 12px}.mb ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .mb li{border:2.5px solid var(--ink);border-radius:999px;padding:4px 12px;font-size:15px;font-weight:500}
 .nx{display:flex;justify-content:space-between;gap:10px;padding:0 28px 26px;flex-wrap:wrap}
@@ -389,6 +404,8 @@ $("#rt").innerHTML=`<div class="tape side-tape"></div>`+
 $("#lt").innerHTML=`<div class="tape side-tape"></div>`+st("left:20%;top:48%;width:60%;height:30%;background:#fff;color:var(--bk);border-radius:6px;font-size:calc(var(--w)*.055);transform:rotate(3deg)","↑ this side up<br>(mostly)")+`<img src="img/stk/tl_mood.png" alt="" style="position:absolute;left:8%;top:4%;width:36%;transform:rotate(-8deg)">`;
 
 const parcel=(p,i)=>`<div class="slot" id="s${i}"><div class="empty"><b>?</b>Still in the box</div><button class="parcel" data-i="${i}" style="--c:${p.c};--c2:${p.c=="#c8f53a"?"#5b7a00":p.c};--r:${(i%2?1:-1)*(1+i%3)}deg" aria-label="Open ${p.t}"><div class="ph"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="om">Open me</span></div><div class="lab"><div class="to"><span>To: you</span><span>From: Hawra</span></div><h3>${p.t}</h3><div class="k">${p.k}</div><div class="bar"></div><span class="stamp">${p.tag}</span></div></button></div>`;
+$("#idl").innerHTML=P.map((p,i)=>`<li><button data-i="${i}" style="--c:${p.c}"><img src="${src(p.cov)}" alt="" loading="lazy"><span class="m"><b>${p.t}</b><small>${p.tag}</small></span></button></li>`).join("");
+document.querySelectorAll("#idl button").forEach(b=>b.onclick=()=>openP(+b.dataset.i));
 $("#cl").innerHTML=[0,1,2].map(i=>parcel(P[i],i)).join("");
 $("#cr").innerHTML=[3,4,5].map(i=>parcel(P[i],i)).join("");
 document.querySelectorAll(".parcel").forEach(b=>b.onclick=()=>{sfx.whoosh();openP(+b.dataset.i)});
@@ -398,15 +415,17 @@ let opened=false,out=new Set(),busy=false;
 const hint=t=>$("#hint").textContent=t;
 const boxPt=()=>{const b=box.getBoundingClientRect();return{x:b.left+b.width/2,y:b.top+b.height*.2}};
 function hop(){shk.classList.remove("hop");void shk.offsetWidth;shk.classList.add("hop")}
-function openBox(){opened=true;scene.classList.remove("closed");box.classList.add("ripped");sfx.rip();setTimeout(()=>{box.classList.add("open");const p=boxPt();burst({x:p.x,y:p.y,peanut:true,n:70})},RM?0:250);hint("Ooh. Click again to pull something out")}
-function fly(i){
-  const slot=$("#s"+i),card=slot.querySelector(".parcel");slot.classList.add("out");out.add(i);document.querySelector(`.deco img[data-s="${i}"]`)?.classList.add("off");sfx.whoosh();setTimeout(sfx.land,RM?0:850);
+function openBox(q){opened=true;scene.classList.remove("closed");box.classList.add("ripped");if(!q)sfx.rip();setTimeout(()=>{box.classList.add("open");if(!q){const p=boxPt();burst({x:p.x,y:p.y,peanut:true,n:70})}},RM?0:250);hint("Ooh. Click again to pull something out")}
+function fly(i,q){
+  const slot=$("#s"+i),card=slot.querySelector(".parcel");slot.classList.add("out");out.add(i);
+  if(q){if(!RM)card.animate([{transform:"translateY(18px)",opacity:0},{transform:`rotate(${getComputedStyle(card).getPropertyValue("--r")})`,opacity:1}],{duration:500,easing:"ease-out"});return}
+  sfx.whoosh();setTimeout(sfx.land,RM?0:850);
   if(RM)return;
   const b=boxPt(),c=card.getBoundingClientRect();
   const dx=b.x-(c.left+c.width/2),dy=b.y-(c.top+c.height/2),r=getComputedStyle(card).getPropertyValue("--r");
   card.animate([{transform:`translate(${dx}px,${dy+40}px) scale(.12) rotate(-25deg)`,opacity:0},{transform:`translate(${dx*.55}px,${dy-160}px) scale(.75) rotate(14deg)`,opacity:1,offset:.45},{transform:`rotate(${r})`}],{duration:950,easing:"cubic-bezier(.25,.8,.25,1)"});
 }
-function done(){hint("That's everything! Now scroll down for the main item: my thesis");setTimeout(()=>{sfx.ding();burst({})},600)}
+function done(q){hint("That's everything! Now scroll down for the main item: my thesis");setTimeout(()=>{sfx.ding();if(!q)burst({})},q?300:600)}
 function pull(extra){
   if(busy)return;
   if(!opened){openBox();return}
@@ -415,11 +434,11 @@ function pull(extra){
   hop();fly(i);
   if(out.size==6)done();else hint(`${extra||""}${P[i].say} (${out.size} of 6)`);
 }
-$("#all").onclick=()=>{if(busy)return;if(!opened)openBox();busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}left.forEach((k,n)=>setTimeout(()=>{hop();fly(k);if(n==left.length-1){busy=false;done()}},(RM?0:450)+n*230))};
+$("#all").onclick=()=>{if(busy)return;if(!opened)openBox(true);busy=true;const left=order.filter(k=>!out.has(k));if(!left.length){busy=false;return}sfx.whoosh();left.forEach((k,n)=>setTimeout(()=>{fly(k,true);if(n==left.length-1){busy=false;done(true)}},(RM?0:350)+n*110))};
 $("#pack").onclick=()=>{
   if(busy||!opened)return;busy=true;const b=boxPt();const list=[...out];sfx.whoosh();
   list.forEach((i,n)=>setTimeout(()=>{const slot=$("#s"+i),card=slot.querySelector(".parcel"),c=card.getBoundingClientRect();
-    const end=()=>{slot.classList.remove("out");document.querySelector(`.deco img[data-s="${i}"]`)?.classList.remove("off")};
+    const end=()=>{slot.classList.remove("out");};
     if(RM)return end();
     card.animate([{transform:getComputedStyle(card).transform},{transform:`translate(${b.x-(c.left+c.width/2)}px,${b.y-(c.top+c.height/2)}px) scale(.1) rotate(30deg)`,opacity:0}],{duration:500,easing:"ease-in"}).onfinish=end},n*120));
   setTimeout(()=>{out.clear();box.classList.remove("open");setTimeout(()=>{box.classList.remove("ripped");scene.classList.add("closed");opened=false;busy=false;sfx.thud();hint("All packed and taped up. Click to open again")},RM?0:700)},(RM?0:list.length*120+500));
